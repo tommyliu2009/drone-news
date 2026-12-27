@@ -100,6 +100,10 @@
    {
     "source": "Yahoo奇摩新聞",
     "url": "https://tw.news.yahoo.com/%E7%B8%BD%E7%B5%B1%E7%9B%83%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%AB%B6%E8%B3%BD%E6%B1%BA%E8%B3%BD%E6%9A%A8%E9%A0%92%E7%8D%8E%E5%85%B8%E7%A6%AE-%E5%9C%8B%E8%BB%8D%E9%9B%99%E9%A0%85%E5%9B%8A%E6%8B%AC%E5%89%8D3-%E5%B1%95%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%93%8D%E6%8E%A7%E5%AF%A6%E5%8A%9B-173200348.html"
+   },
+   {
+    "source": "青年日報",
+    "url": "https://www.msn.com/zh-tw/news/other/%E7%B8%BD%E7%B5%B1%E7%9B%83%E7%84%A1%E4%BA%BA%E6%A9%9F%E9%97%9C%E9%8D%B5%E6%8A%80%E8%A1%93%E7%AB%B6%E8%B3%BD-%E4%B8%AD%E7%A7%91%E9%99%A2%E5%AD%B8%E7%A0%94%E5%90%88%E4%BD%9C%E6%8C%91%E6%88%B0%E6%A5%B5%E9%99%90/ar-AA2kj4lc"
    }
   ]
  },
@@ -299,6 +303,22 @@
   "translated": false,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://money.udn.com/money/story/5640/9954013": {
+  "id": "633c12fdb411",
+  "url": "https://money.udn.com/money/story/5640/9954013",
+  "title_orig": "恩智浦強化安全技術 攻實體AI商機",
+  "title_zh": "恩智浦強化安全技術 攻實體AI商機 無人機基礎系統也亮相",
+  "summary_zh": "恩智浦半導體看好實體AI市場潛力，積極強化邊緣運算、功能安全、資訊安全及軟硬體整合等技術佈局。執行副總裁Charles Dachs於「2026恩智浦創新技術峰會．臺北」表示，實體AI將帶來龐大市場商機，同時也對既有系統架構帶來全新挑戰。恩智浦旗下產品涵蓋支援微型機器學習的超低功耗微控制器，以及可執行數十億引數生成式AI模型的高階應用處理器。峰會現場亦展示無人機基礎系統，整合AI運算、硬體平臺及軟體開發工具，協助業者減少跨供應商整合、測試與驗證所需時間。",
+  "source": "經濟日報",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "global",
+  "date": "2026-12-22",
+  "published": "2026-12-22T14:37+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
  "https://money.udn.com/money/story/5710/9937749": {
   "id": "c5f825acc9bd",
   "url": "https://money.udn.com/money/story/5710/9937749",
@@ -363,6 +383,22 @@
   "translated": false,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://www.ctee.com.tw/news/20261221700079-439901": {
+  "id": "ce615b377048",
+  "url": "https://www.ctee.com.tw/news/20261221700079-439901",
+  "title_orig": "無人載具台廠多路並進 商機一把抓",
+  "title_zh": "無人載具臺廠多路並進 商機一把抓",
+  "summary_zh": "臺灣無人機與無人船商機預計2027年噴發，業者採三路進擊搶單：一路搶標國防部三大百億採購案，一路積極開發離岸風場等民用商機，還有一路臺美業者合攻國際市場，將臺灣打造為製造、維修、後勤中心，主打非紅供應鏈。漢翔指出，在地化生產是搶下國際大單關鍵，將在美國亞利桑那州廠房轉化為「臺廠赴美支援平臺」，預留無人機最後組裝產線。臺船則開發離岸風場運維、海巡驅離警戒的中小型無人艇，並攜手美商HavocAI走向國際市場，放眼太平洋第一島鏈防務商機及東南亞、大洋洲多島國運補商機。",
+  "source": "工商時報",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-21",
+  "published": "2026-12-21T00:00+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
  "https://www.ctee.com.tw/news/20261225700099-439901": {
   "id": "6b8ddc640d99",
   "url": "https://www.ctee.com.tw/news/20261225700099-439901",
@@ -411,6 +447,22 @@
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
  },
+ "https://www.ctee.com.tw/news/20261224700027-430805": {
+  "id": "2812a32c7a7a",
+  "url": "https://www.ctee.com.tw/news/20261224700027-430805",
+  "title_orig": "遼寧｜瀋陽立法促進低空經濟發展",
+  "title_zh": "遼寧瀋陽立法促進低空經濟發展 條例2027年1月1日施行",
+  "summary_zh": "瀋陽人大常委會頒布「低空經濟促進條例」，將於2027年1月1日起施行，這是瀋陽低空經濟領域的首部基礎性、綜合性地方法規，旨在化解體制與制度障礙並確保飛行安全。目前該市相關企業已達200多家，產業規模約人民幣45億元。",
+  "source": "工商時報",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-24",
+  "published": "2026-12-24T00:00+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
  "https://www.ctee.com.tw/news/20261221700076-439901": {
   "id": "e389311ec462",
   "url": "https://www.ctee.com.tw/news/20261221700076-439901",
@@ -442,6 +494,22 @@
   "published": "2026-12-24T00:00+08:00",
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://news.ltn.com.tw/news/Pingtung/breakingnews/5672539": {
+  "id": "bced88f0ea1d",
+  "url": "https://news.ltn.com.tw/news/Pingtung/breakingnews/5672539",
+  "title_orig": "飛行秀來了！屏東無人機航空嘉年華 12/19、20登場",
+  "title_zh": "飛行秀來了！屏東無人機航空嘉年華12月19、20日登場",
+  "summary_zh": "屏東縣政府與屏東縣無人機協會合作，將於12月19日至20日在屏東縣遙控無人機飛行場舉辦「2026屏東無人機航空嘉年華」，透過飛行展演、科技體驗及產業應用展示，推廣無人機多元應用與低空經濟。現場規劃免費無人機足球、FPV穿越機及定翼無人機體驗，並新設多旋翼IIC級術科測驗場地，因應大型無人機操作訓練及考照需求。",
+  "source": "自由時報電子報",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "application",
+  "date": "2026-12-14",
+  "published": "2026-12-14T17:26+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
  "https://news.cts.com.tw/cna/international/202612/202612213114394.html": {
   "id": "d20cd5172f4a",
@@ -520,6 +588,10 @@
    {
     "source": "新頭條新聞",
     "url": "https://www.thehubnews.net/archives/699497"
+   },
+   {
+    "source": "TDN TODAY 善思新聞網",
+    "url": "https://tdn.today/posts/795851/%E5%85%A8%E5%9C%8B%E9%A6%96%E5%89%B5%E3%80%8C%E7%84%A1%E4%BA%BA%E6%A9%9F%E5%B0%96%E7%82%AE%E5%9F%8E%E5%9F%B9%E8%A8%93%E7%87%9F%E3%80%8D%E7%86%B1%E8%A1%80%E9%96%8B%E8%A8%93%E3%80%80%E5%95%9F%E5%8B%95"
    }
   ]
  },
@@ -1130,8 +1202,44 @@
    {
     "source": "KMIB",
     "url": "https://www.kmib.co.kr/en/article/20261227500685"
+   },
+   {
+    "source": "Yahoo",
+    "url": "https://www.yahoo.com/news/world/articles/flight-russian-drone-crashed-poland-065500069.html"
    }
   ]
+ },
+ "https://dronexl.co/2026/12/27/putnam-sheriff-drone-flights-above-400-feet-exonerated": {
+  "id": "73809eb8e333",
+  "url": "https://dronexl.co/2026/12/27/putnam-sheriff-drone-flights-above-400-feet-exonerated",
+  "title_orig": "Putnam Sheriff Closes Complaint Over Drones Logged Above 400 Feet",
+  "title_zh": "普特南縣警長結束無人機超過 400 英尺飛行投訴，未說明理由",
+  "summary_zh": "紐約州普特南縣警長 Brian Hess 結結束一項關於警員無人機飛行超過 400 英尺的投訴，將指控標記為「無罪/證據不足」，信函未說明理由。投訴來自持有 FAA 執照的無人機飛行員 Sam Cooperman，他指出飛行記錄顯示自 2024 年 11 月 25 日以來，至少有 213 次超過 400 英尺，其中六次超過 1000 英尺，最高達 1238 英尺。警長辦公室表示未找到 FAA 豁免檔案，並正準備耗資 130 萬美元的五年「無人機先行響應」計畫。Cooperman 要求將各航班最高高度顯示於公開儀錶板。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-28",
+  "published": "2026-12-28T04:31+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://dronexl.co/2026/12/27/luke-bell-peregreen-v5-cape-town-drone-speed-race": {
+  "id": "eae1479287ce",
+  "url": "https://dronexl.co/2026/12/27/luke-bell-peregreen-v5-cape-town-drone-speed-race",
+  "title_orig": "Luke Bell's Peregreen V5 Drone Broke at the Race It Was Built For",
+  "title_zh": "Luke Bell Peregreen V5 極速無人機開普敦賽事五度失敗未破紀錄",
+  "summary_zh": "Luke Maximo Bell 為開普敦賽事打造的 Peregreen V5 極速無人機於 11 月 29 日出賽，但未完成紀錄挑戰。V5 機架以金屬印刷，兼作馬達散熱片，電池升級至 14 顆電芯與 176 瓦時，預計動力提升至少 40%。模擬顯示空氣阻力比 V4 降低 48%，曾於半油門下達到 460 km/h。然而賽事期間發生五次故障，包括機架起火、速度控制器空中失效、機臂過度震動、高速飛行墜地及賽道日馬達受損。Bell 表示 V5 預計於 2027 年初回歸。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-28",
+  "published": "2026-12-28T04:45+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
  "https://dronexl.co/2026/12/27/tamil-nadu-police-drones-escaped-american-ulundurpet": {
   "id": "c4219b244594",
@@ -1162,6 +1270,22 @@
   "category": "application",
   "date": "2026-12-19",
   "published": "2026-12-19T15:10+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://dronedj.com/2026/12/02/palladyne-ai-swarmos-autonomous-drones": {
+  "id": "fbe1cf28865e",
+  "url": "https://dronedj.com/2026/12/02/palladyne-ai-swarmos-autonomous-drones",
+  "title_orig": "Palladyne AI tests 300-drone swarm against jamming and aircraft losses",
+  "title_zh": "Palladyne AI 測試300架無人機群 對抗干擾與機隊損失",
+  "summary_zh": "美國科技公司Palladyne AI表示，其SwarmOS協作自主軟體成功協調300架虛擬無人機進行即時模擬，能搜尋並追蹤移動目標，同時適應機隊損失、電子戰干擾與通訊劣化。每架無人機獨立執行實際可部署的SwarmOS軟體，自行做出任務決策並與群組協作完成共同目標。該公司稱這是內部新紀錄，展示大規模自主無人機作業在未來軍事任務中的運作方式，無人機可分割搜尋區域、同時追蹤多個目標，並在機隊損失時自動重新分配任務。",
+  "source": "DroneDJ",
+  "feed": "DroneDJ",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-03",
+  "published": "2026-12-03T15:15+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
@@ -1226,6 +1350,38 @@
   "category": "industry",
   "date": "2026-12-10",
   "published": "2026-12-10T15:43+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller": {
+  "id": "54b521db1eeb",
+  "url": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller",
+  "title_orig": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
+  "title_zh": "Ruko 推出 F11PRO 2 Plus 無人機，搭載 1200 尼特觸控螢幕遙控器",
+  "summary_zh": "Ruko 最新推出 F11PRO 2 Plus (RC4) 相機無人機，最大升級在於內建 5.5 吋 1080p 觸控螢幕遙控器，亮度達 1200 尼特，讓飛行員無需連線手機即可操作，戶外強光下也能清楚監看即時影像。無人機支援 8K 靜態攝影與 4K 30fps 錄影，並具備三軸雲臺與多項智慧飛行功能，適合休閒飛行、旅遊與內容創作者使用。遙控器開機自動連線，亦可同時將即時畫面傳至手機，提升操作彈性。",
+  "source": "DroneDJ",
+  "feed": "DroneDJ",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-02",
+  "published": "2026-12-02T15:58+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://dronedj.com/2026/11/30/dji-pilot-2-drine-plugin": {
+  "id": "5eb3f50b4184",
+  "url": "https://dronedj.com/2026/11/30/dji-pilot-2-drine-plugin",
+  "title_orig": "DJI opens Pilot 2 to custom plugins for enterprise drone operations",
+  "title_zh": "DJI 開放 Pilot 2 支援第三方外掛，強化企業級無人機作業",
+  "summary_zh": "DJI 推出 DJI Pilot Plugin，允許第三方產業應用直接整合至 DJI Pilot 2 企業飛行軟體，讓開發者無需從零建立飛行基礎功能，即可專注開發針對緊急救援、基礎建設檢查、建築等領域的專業工具。外掛以浮動視窗方式與 Pilot 2 並行運作，避免操作員頻繁切換程式。DJI 同時提供 Open Pilot Wizard 開發助手，並透過 DJI App HUB 進行分發，協助企業客戶快速部署客製化無人機作業流程。",
+  "source": "DroneDJ",
+  "feed": "DroneDJ",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-01",
+  "published": "2026-12-01T15:57+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
@@ -1379,6 +1535,28 @@
    }
   ]
  },
+ "https://www.yahoo.com/news/world/articles/suspected-russian-drone-crashes-explodes-125249210.html": {
+  "id": "b7a123d31711",
+  "url": "https://www.yahoo.com/news/world/articles/suspected-russian-drone-crashes-explodes-125249210.html",
+  "title_orig": "Suspected Russian drone crashes, explodes in Moldova near border with Ukraine amid overnight attack",
+  "title_zh": "疑似俄羅斯無人機墜落摩爾多瓦 邊境附近爆炸",
+  "summary_zh": "摩爾多瓦警方報導，一架疑似俄羅斯Geran無人機在烏克蘭夜間攻擊期間，墜落於北部佈列欣區米海萊尼村外的田野，距離最近住家僅250公尺，並引發爆炸與火災。爆炸留下直徑五公尺、深一公尺的坑洞，無人機殘骸散落周圍。調查人員尋回彈頭、引擎、機翼與電子元件等部件。摩國國防部表示當晚及隔晨發生三起領空侵犯事件，兩架無人機飛回烏克蘭領空，一架噴射動力無人機在切爾諾盧卡村附近從雷達消失。當局暫未確認墜機是否為消失的那架。摩國外交部譴責侵犯領空行為，危及民眾生命，並呼籲莫斯科尊重主權與領土完整。",
+  "source": "Yahoo",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-27",
+  "published": "2026-12-27T12:52+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "also": [
+   {
+    "source": "Times Now",
+    "url": "https://www.msn.com/en-in/news/other/russian-airspace-incursions-rattle-europe-as-suspected-drone-crashes-in-moldova/ar-AA2kqknG"
+   }
+  ]
+ },
  "https://www.setn.com/news/1962206": {
   "id": "a58062788f9d",
   "url": "https://www.setn.com/news/1962206",
@@ -1481,6 +1659,22 @@
    }
   ]
  },
+ "https://times.586.com.tw/2026/12/1029029": {
+  "id": "3da74246f4da",
+  "url": "https://times.586.com.tw/2026/12/1029029",
+  "title_orig": "中市工策會攜手航太專業團隊 培育無人機人才走向飛行場！",
+  "title_zh": "臺中工策會攜手航太團隊 培育無人機人才走向飛行場",
+  "summary_zh": "臺中市工商發展投資策進會2026年12月21日舉辦「無人機產業應用與法規」專題講座，攜手創宇航太專業團隊，結合產業應用、飛行法規及實地參訪，帶領學員從課堂走進專業飛行場域。課程涵蓋無人機在農業、工業巡檢及物流運輸等領域的應用潛力，協助企業及民眾探索新興產業商機與職涯發展方向。總幹事陳學聖表示，臺中擁有精密機械、航太零元件及智慧製造等產業優勢，盼透過此次課程培養符合產業需求的技術能力。下午安排學員前往創宇飛訓中心大里飛行場參訪，透過現場飛行觀摩瞭解飛行前準備、操作程式及安全管理。",
+  "source": "times.586.com.tw",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "education",
+  "date": "2026-12-22",
+  "published": "2026-12-22T00:00+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
  "https://circuitdigest.com/articles/suind-bumblebee-autonomous-agricultural-drone": {
   "id": "1faada9722bf",
   "url": "https://circuitdigest.com/articles/suind-bumblebee-autonomous-agricultural-drone",
@@ -1533,7 +1727,13 @@
   "date": "2026-12-20",
   "published": "2026-12-20T11:46+08:00",
   "translated": false,
-  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "also": [
+   {
+    "source": "三立新聞網",
+    "url": "https://www.setn.com/news/1958893"
+   }
+  ]
  },
  "https://www.chinatimes.com/opinion/20261219002902-262102": {
   "id": "29968b5170eb",
@@ -1621,6 +1821,23 @@
   "translated": false,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://tw.stock.yahoo.com/news/%E5%A5%A7%E7%BE%A9%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%95%B8%E4%BD%8D%E5%8F%8D%E5%88%B6%E7%B3%BB%E7%B5%B1%E8%A8%88%E7%95%AB%E7%8D%B23-000%E8%90%AC%E8%A3%9C%E5%8A%A9-085800338.html": {
+  "id": "4ae98a53b9be",
+  "url": "https://tw.stock.yahoo.com/news/%E5%A5%A7%E7%BE%A9%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%95%B8%E4%BD%8D%E5%8F%8D%E5%88%B6%E7%B3%BB%E7%B5%B1%E8%A8%88%E7%95%AB%E7%8D%B23-000%E8%90%AC%E8%A3%9C%E5%8A%A9-085800338.html",
+  "title_orig": "奧義無人機數位反制系統計畫獲3,000萬補助",
+  "title_zh": "奧義無人機數位反制系統計畫獲3000萬補助",
+  "summary_zh": "奧義賽博-KY旗下子公司奧義智慧，以「無人機數位反制系統計畫」透過經濟部「產業升級創新平臺輔導計畫」審議，獲核定政府補助新臺幣3000萬元，並於12月10日簽署補助契約。該計畫聚焦發展「數位反制」技術，以資安分析取代單純訊號壓制，目標建立適用於國防、政府及關鍵場域的無人機偵測與反制系統。奧義智慧將於今年底前進行第一階段查核驗收，透過後補助款將認列為業外收入，挹注集團獲利。研發成果預計延伸應用於軍民通用之低空安全防護市場，並與集團現有資安產品形成互補。",
+  "source": "tw.stock",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-17",
+  "published": "2026-12-17T16:58+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "also": []
+ },
  "https://www.tcpttw.com/article/d98e8352-2bf8-4496-a930-fbf1d57afe27": {
   "id": "ee057fed950b",
   "url": "https://www.tcpttw.com/article/d98e8352-2bf8-4496-a930-fbf1d57afe27",
@@ -1634,6 +1851,22 @@
   "category": "industry",
   "date": "2026-12-26",
   "published": "2026-12-26T16:02+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://def.ltn.com.tw/article/breakingnews/5656420": {
+  "id": "05d5c085c62f",
+  "url": "https://def.ltn.com.tw/article/breakingnews/5656420",
+  "title_orig": "反制FPV無人機最後防線！英軍證實霰彈槍改打「鎢彈」效果勝過鉛彈",
+  "title_zh": "英軍證實霰彈槍改打鎢彈 反制FPV無人機效果優於鉛彈",
+  "summary_zh": "英國國防部證實，陸軍在針對小型無人機的比較測試中，發現使用特製鎢彈的霰彈槍彈藥表現優於傳統鉛彈。國防副大臣波拉德11月24日在國會書面答詢中披露結果，指出當電子干擾無法攔下逼近無人機時，霰彈槍成為步兵近距離自保的最後防線。鎢基彈丸密度較高，有助維持動能並破壞無人機推進系統與電子元件，但實際效果仍視配方與交戰距離而定。英國國防部亦於11月17日宣佈投入2500萬英鎊，為北約東翼英軍部隊增購無人機、電戰裝置與額外霰彈槍。目前尚未決定採購鎢彈。",
+  "source": "自由軍武頻道",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "global",
+  "date": "2026-11-28",
+  "published": "2026-11-28T16:42+08:00",
   "translated": false,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
@@ -1779,6 +2012,22 @@
   "date": "2026-12-25",
   "published": "2026-12-25T18:21+08:00",
   "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://www.upmedia.mg/tw/international/headlines/277485": {
+  "id": "8da8f29263e6",
+  "url": "https://www.upmedia.mg/tw/international/headlines/277485",
+  "title_orig": "俄國混合戰爭鎖定歐洲國防企業！高層全天候聘保鑣、改用臨時手機防暗殺",
+  "title_zh": "俄羅斯混合戰爭鎖定歐洲國防企業 高層聘保鑣防暗殺",
+  "summary_zh": "路透社報導，俄羅斯正加強混合戰爭行動，鎖定向烏克蘭供應武器與攻擊型無人機的歐洲國防企業高層。德國國防新創公司負責人圖曼因涉遭俄羅斯策畫暗殺，已躲藏長達一年，並聘請全天候保鑣、頻繁更換藏身地點。萊茵金屬、PBS Group與捷克無人機製造商U&C UAS等國防企業表示，自2022年俄羅斯全面入侵烏克蘭以來，面臨風險不斷升高，包括網路駭入、蓄意破壞與暗殺企圖，多家企業已加強高層私人維安與使用臨時手機等防護措施。",
+  "source": "上報",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "global",
+  "date": "2026-12-21",
+  "published": "2026-12-21T17:47+08:00",
+  "translated": false,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
  "https://www.techbang.com/posts/136032-solanika-drone-laser-powered-flight-record": {
@@ -2011,6 +2260,38 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://www.baltimoresun.com/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions": {
+  "id": "6f86839d872e",
+  "url": "https://www.baltimoresun.com/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+  "title_orig": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+  "title_zh": "俄羅斯攻擊烏克蘭造成12死 鄰國頻傳無人機侵入與墜落",
+  "summary_zh": "俄羅斯持續對烏克蘭發動攻擊，週日造成全國至少12人死亡，其中頓涅茨克4人、哈爾科夫4人，扎波羅熱與伊萬諾-弗蘭科夫斯克各1人，基輔市亦有1人因俄羅斯無人機擊中五層公寓而喪生。烏克蘭總統澤倫斯基指出，過去一週俄羅斯發射超過1750架攻擊無人機與近1000枚導引航空炸彈，並摧毀敖德薩區紅十字會倉庫。鄰國也頻傳無人機侵入與墜落事件，顯示戰事影響已擴及周邊國家安全。",
+  "source": "The Baltimore Sun",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-27",
+  "published": "2026-12-27T19:18+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://tw.stock.yahoo.com/news/%E6%BC%A2%E7%BF%94%E5%B8%83%E5%B1%80%E7%86%B1%E5%A1%91%E8%A4%87%E6%9D%90-%E7%9F%AD%E6%9C%9F%E7%9C%8B%E5%A5%BD%E7%84%A1%E4%BA%BA%E6%A9%9F%E5%95%86%E6%A9%9F%E6%87%89%E7%94%A8-010100009.html": {
+  "id": "d37e3d13d382",
+  "url": "https://tw.stock.yahoo.com/news/%E6%BC%A2%E7%BF%94%E5%B8%83%E5%B1%80%E7%86%B1%E5%A1%91%E8%A4%87%E6%9D%90-%E7%9F%AD%E6%9C%9F%E7%9C%8B%E5%A5%BD%E7%84%A1%E4%BA%BA%E6%A9%9F%E5%95%86%E6%A9%9F%E6%87%89%E7%94%A8-010100009.html",
+  "title_orig": "漢翔布局熱塑複材，短期看好無人機商機應用",
+  "title_zh": "漢翔佈局熱塑複材 短期看好無人機商機應用",
+  "summary_zh": "漢翔公司積極佈局次世代航太材料，攜手臺塑與塑膠中心研發熱塑性複合材料，短期將瞄準無人機應用。熱塑複材具備成型週期短、易儲存及可回收等優勢，有助縮短無人機製程時間、降低製造成本及減少工業廢料，符合無人機市場規模化與消耗型產品發展趨勢。漢翔未來將深化熱塑複材關鍵製程及自動化技術，並與國內材料供應鏈合作，搶攻新一代航空製造技術先機。",
+  "source": "tw.stock",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-17",
+  "published": "2026-12-17T09:01+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
  "https://hoodline.com/2026/12/torrance-startup-odin-dynamics-nabs-20m-in-contracts-for-underwater-drone-fleet": {
   "id": "18043c2ce657",
   "url": "https://hoodline.com/2026/12/torrance-startup-odin-dynamics-nabs-20m-in-contracts-for-underwater-drone-fleet",
@@ -2057,6 +2338,22 @@
   "date": "2026-12-23",
   "published": "2026-12-23T17:09+08:00",
   "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://tw.news.yahoo.com/%E5%B4%91%E5%B1%B1%E7%A7%91%E5%A4%A7%E6%94%9C%E6%89%8B%E5%8F%B0%E7%81%A3%E5%B8%8C%E6%9C%9B%E5%89%B5%E6%96%B0%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%BE%A4%E9%A3%9B%E7%A7%80-%E7%94%A2%E5%AD%B8%E5%90%88%E4%BD%9C%E9%BB%9E%E4%BA%AE%E5%85%A8%E5%8F%B0%E6%9C%80%E9%AB%98%E8%81%96%E8%AA%95%E5%9C%B0%E6%A8%99-095927315.html": {
+  "id": "e8f694de554f",
+  "url": "https://tw.news.yahoo.com/%E5%B4%91%E5%B1%B1%E7%A7%91%E5%A4%A7%E6%94%9C%E6%89%8B%E5%8F%B0%E7%81%A3%E5%B8%8C%E6%9C%9B%E5%89%B5%E6%96%B0%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%BE%A4%E9%A3%9B%E7%A7%80-%E7%94%A2%E5%AD%B8%E5%90%88%E4%BD%9C%E9%BB%9E%E4%BA%AE%E5%85%A8%E5%8F%B0%E6%9C%80%E9%AB%98%E8%81%96%E8%AA%95%E5%9C%B0%E6%A8%99-095927315.html",
+  "title_orig": "崑山科大攜手台灣希望創新無人機群飛秀 產學合作點亮全台最高聖誕地標",
+  "title_zh": "崑山科大攜手臺灣希望創新辦無人機群飛秀 點亮全臺最高聖誕地標",
+  "summary_zh": "崑山科技大學於圖書館前廣場舉辦「璀璨崑山」聖誕點燈公益市集，臺南市長黃偉哲與校長李天祥出席點亮高達30公尺的全臺最高聖誕燈裝置。創意媒體學院與國內無人機展演龍頭臺灣希望創新產學合作，推出百臺無人機群飛燈光秀，三系師生跨領域協作完成動態圖形設計、音樂整合與空拍紀錄。活動並匯聚文創美食攤位與愛心義賣，吸引師生與市民觀賞。",
+  "source": "Yahoo奇摩新聞",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "education",
+  "date": "2026-12-18",
+  "published": "2026-12-18T09:46+08:00",
+  "translated": false,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
  "https://newtalk.tw/citizen/view/75646": {
@@ -2351,6 +2648,22 @@
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
  },
+ "https://cnews.com.tw/204261201a05": {
+  "id": "c0bf57d3dcc2",
+  "url": "https://cnews.com.tw/204261201a05",
+  "title_orig": "AI進駐圓山 機器狗走紅毯無人機巡檢西密道首推多語導覽",
+  "title_zh": "圓山大飯店展出 5G 無人機高空巡檢與 AI 多語導覽 打造智慧觀光示範場域",
+  "summary_zh": "2023 年 12 月 1 日，交通部觀光署於圓山大飯店舉辦第 4 屆觀光產業數位博覽會，展示機器狗迎賓、無人自駕車接駁、5G 無人機高空巡檢及 AI 多語導覽等科技。現場超過 50 家團隊、近 70 項解決方案，示範「陸空同臺」如何提升觀光安全與服務效率，並同步推出「臺灣保遊」智慧觀光平臺，協助業者拓客。展期至 12 月 2 日，強調科技落地解決缺工缺資源問題。",
+  "source": "匯流新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "application",
+  "date": "2026-12-01",
+  "published": "2026-12-01T11:31+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b"
+ },
  "https://www.aol.com/articles/china-vision-drone-economy-shows-063000000.html": {
   "id": "f52473147280",
   "url": "https://www.aol.com/articles/china-vision-drone-economy-shows-063000000.html",
@@ -2366,6 +2679,22 @@
   "published": "2026-12-23T06:30+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://ec.ltn.com.tw/article/breakingnews/5676023": {
+  "id": "075a87c13595",
+  "url": "https://ec.ltn.com.tw/article/breakingnews/5676023",
+  "title_orig": "奧義攜手創泓 搶無人機防禦百億商機",
+  "title_zh": "奧義攜手創泓 搶佔百億無人機防禦市場",
+  "summary_zh": "資安廠商奧義賽博（7823）與創泓科技（7714）於今日簽署戰略代理合作，將於明年第一季推出全系列無人機反制產品，提供空域安全偵測服務，目標客戶包括警政、國防及關鍵基礎設施。雙方強調產品全臺研發、非紅供應鏈零件，採訂閱制降低建置門檻，已與科學園區、醫院等多家單位洽談，預計明年大量推廣，成為公司成長引擎。",
+  "source": "自由財經",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-17",
+  "published": "2026-12-17T17:48+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b"
  },
  "https://tw.news.yahoo.com/%E5%9C%8B%E9%98%B2%E9%99%A2-%E6%97%A5%E6%B5%B7%E8%87%AA%E8%A8%AD%E7%84%A1%E4%BA%BA%E6%A9%9F%E9%9A%8A-%E8%B3%BC23%E6%9E%B6%E7%9B%AF%E5%85%B1%E8%89%A6-143000591.html": {
   "id": "874827c2b4fe",
@@ -2415,6 +2744,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://newtalk.tw/news/view/2026-12-25/1078750": {
+  "id": "a7a12043b303",
+  "url": "https://newtalk.tw/news/view/2026-12-25/1078750",
+  "title_orig": "馬斯克旗下SpaceX坦承限制烏軍星鏈！稱無人機作戰違反合約",
+  "title_zh": "SpaceX 承認限制烏克蘭星鏈 無人機作戰違約引發美軍關切",
+  "summary_zh": "美國太空公司 SpaceX 表示，2023 年 10 月因烏克蘭使用星鏈進行遠端無人機攻擊，違反合約授權，遂限制其連線速度超過每小時 129 公里，導致烏軍跨境打擊受阻。SpaceX 強調未授予空中使用權，且烏克蘭未購買相關服務。此舉引發美國空軍與國會檢視商業衛星網路在軍事支援的可靠性與合約條款，並加速政府自有星盾（Starshield）網路建置。",
+  "source": "Newtalk新聞",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "global",
+  "date": "2026-12-25",
+  "published": "2026-12-25T13:11+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b"
+ },
  "https://www.unmannedairspace.info/counter-uas-systems-and-policies/eos-targets-further-counter-drone-expansion-as-order-book-reaches-record-level": {
   "id": "239c52012159",
   "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/eos-targets-further-counter-drone-expansion-as-order-book-reaches-record-level",
@@ -2430,6 +2775,22 @@
   "published": "2026-12-23T17:38+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://www.setn.com/news/1941793": {
+  "id": "0e8625b26a7c",
+  "url": "https://www.setn.com/news/1941793",
+  "title_orig": "200名消防弟兄齊聚沙崙！聚焦無人機與機器人救災 強化安全管理",
+  "title_zh": "臺南消防研討會聚焦無人機與救災機器人 強化第一線安全與應變能力",
+  "summary_zh": "2023 年 11 月 19 日，臺南市消防局於沙崙綠能科技示範場舉辦「消防救災安全與科技應用研討會」，邀請內政部消防署等單位共 200 名消防人員參與。會議聚焦職業安全、化災應變、無人機操作、事故安全管理及救災機器人等五大主題，分享無人機實務操作與機器人救災案例，期望提升消防人員災害應變與風險管控效能。",
+  "source": "三立新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "application",
+  "date": "2026-11-19",
+  "published": "2026-11-19T17:28+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b"
  },
  "https://www.upmedia.mg/tw/international/headlines/277830": {
   "id": "26c91b5a803b",
@@ -2500,6 +2861,22 @@
   "published": "2026-12-26T09:32+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://indiawest.com/india-is-betting-big-on-commercial-drones": {
+  "id": "3029cf050d3d",
+  "url": "https://indiawest.com/india-is-betting-big-on-commercial-drones",
+  "title_orig": "India Is Betting Big On Commercial Drones",
+  "title_zh": "印度大力投資商業無人機 市值預估 2026 年達 1.88 億美元",
+  "summary_zh": "根據 B2K Analytics 報告，印度商業無人機產業在 2026 財年市值約 1.88 億美元，預計至 2029 財年年複合成長率 17.98%。無人機在農業噴藥上可降低近 80% 成本，單機可在 6‑6.6 甲地覆蓋手工噴藥 1 甲的時間。全國已有 122 架取得民航總局型別證書，其中約 70% 用於農業噴藥，24% 用於監測與測繪。政府禁令與生產連結激勵等政策正推動本土製造與研發。",
+  "source": "India West",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-25",
+  "published": "2026-12-25T00:00+08:00",
+  "translated": true,
+  "model": "groq::openai/gpt-oss-120b"
  },
  "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war": {
   "id": "eb2894d570a0",
@@ -2619,6 +2996,22 @@
   "translated": true,
   "model": "groq::openai/gpt-oss-120b"
  },
+ "https://www.msn.com/zh-tw/%E6%8A%80%E8%A1%93/%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7/%E7%B2%BE%E9%81%B8-%E5%8F%B0%E7%81%A3%E7%84%A1%E4%BA%BA%E6%A9%9F%E4%B8%80%E6%97%A6%E9%87%8F%E7%94%A2-%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%90%8C%E7%9A%84%E6%95%85%E4%BA%8B-ai%E8%9C%82%E7%BE%A4%E6%AF%AB%E7%A7%92%E5%AE%9A%E7%94%9F%E6%AD%BB-%E6%99%B6%E7%89%87%E7%AE%97%E5%8A%9B%E6%B1%BA%E5%8B%9D%E8%B2%A0-%E6%98%8E%E5%B1%85%E6%AD%A3%E6%8F%AD-%E4%B8%AD%E5%85%B1%E5%8D%A1%E5%BE%97%E4%BD%8F%E5%92%8C%E5%B9%B3-%E5%8D%A1%E4%B8%8D%E4%BD%8F%E9%96%8B%E6%88%B0-%E6%98%8E%E5%B1%85%E6%AD%A3-%E5%8A%89%E5%AF%B6%E5%82%91-%E5%AF%B6%E5%82%91%E6%80%8E%E9%BA%BC%E8%AA%AA/vi-AA2kgSBN": {
+  "id": "3c9f547c0287",
+  "url": "https://www.msn.com/zh-tw/%E6%8A%80%E8%A1%93/%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7/%E7%B2%BE%E9%81%B8-%E5%8F%B0%E7%81%A3%E7%84%A1%E4%BA%BA%E6%A9%9F%E4%B8%80%E6%97%A6%E9%87%8F%E7%94%A2-%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%90%8C%E7%9A%84%E6%95%85%E4%BA%8B-ai%E8%9C%82%E7%BE%A4%E6%AF%AB%E7%A7%92%E5%AE%9A%E7%94%9F%E6%AD%BB-%E6%99%B6%E7%89%87%E7%AE%97%E5%8A%9B%E6%B1%BA%E5%8B%9D%E8%B2%A0-%E6%98%8E%E5%B1%85%E6%AD%A3%E6%8F%AD-%E4%B8%AD%E5%85%B1%E5%8D%A1%E5%BE%97%E4%BD%8F%E5%92%8C%E5%B9%B3-%E5%8D%A1%E4%B8%8D%E4%BD%8F%E9%96%8B%E6%88%B0-%E6%98%8E%E5%B1%85%E6%AD%A3-%E5%8A%89%E5%AF%B6%E5%82%91-%E5%AF%B6%E5%82%91%E6%80%8E%E9%BA%BC%E8%AA%AA/vi-AA2kgSBN",
+  "title_orig": "【精選】台灣無人機一旦量產「就是不同的故事」！？AI蜂群毫秒定生死、晶片算力決勝負…明居正揭：中共卡得住和平、卡不住開戰 ...",
+  "title_zh": "臺灣無人機一旦量產「就是不同的故事」！？AI蜂群毫秒定生死、晶片算力決勝負…明居正揭：中共卡得住和平、卡不住開戰",
+  "summary_zh": "明居正指出，臺灣具備製造無人機的實力，但目前受限於國會與中共隔海卡住，無法大量生產。他強調，一旦開戰臺灣若動員自行製造無人機，不僅能做出來，產量也能大幅提升，情勢將完全不同。無人機僅為中共攻臺盤算中的一塊拼圖，AI蜂群與晶片算力將成為關鍵勝負手。",
+  "source": "東森財經",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "global",
+  "date": "2026-12-24",
+  "published": "2026-12-24T13:00+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
  "https://interestingengineering.com/military/shield-ai-x-bat-tethered-vertical-tests": {
   "id": "4907a7b913a2",
   "url": "https://interestingengineering.com/military/shield-ai-x-bat-tethered-vertical-tests",
@@ -2633,6 +3026,22 @@
   "date": "2026-12-26",
   "published": "2026-12-26T14:10+08:00",
   "translated": true,
+  "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://n.yam.com/Article/20261126571033": {
+  "id": "f78ed2846842",
+  "url": "https://n.yam.com/Article/20261126571033",
+  "title_orig": "無人機考照有據點 建國科大首場測驗開出全壘打",
+  "title_zh": "建國科大設立彰化唯一無人機合格考場 首場測驗消防人員全員透過",
+  "summary_zh": "2023 年 11 月 24 日，建國科技大學獲民航局核准在彰化設立唯一兼具學、術科的無人機合格考場。首場測驗由彰化縣消防局 12 名學員參加，面對強風細雨，全部順利透過，取證率 100%。校方將結合考照課程，培育在地無人機操作人才，未來用於災情勘查、即時指揮與救災勤務，提高救援效率。",
+  "source": "yam",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "education",
+  "date": "2026-11-26",
+  "published": "2026-11-26T23:08+08:00",
+  "translated": false,
   "model": "groq::openai/gpt-oss-120b"
  },
  "https://tw.news.yahoo.com/%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%87%89%E7%94%A8-%E5%B0%8E%E5%85%A5%E6%95%91%E7%81%BD-%E6%99%BA%E6%85%A7%E8%BE%B2%E6%A5%AD-111935101.html": {
@@ -2939,6 +3348,22 @@
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
  },
+ "https://wsvn.com/news/local/florida/lake-county-drones-flood-mapping": {
+  "id": "47177d649236",
+  "url": "https://wsvn.com/news/local/florida/lake-county-drones-flood-mapping",
+  "title_orig": "Lake County deputies use drones to map floodwater areas impacting neighborhoods in Astor",
+  "title_zh": "美國佛州治安官動用無人機繪製洪水淹沒區域圖",
+  "summary_zh": "美國佛羅裡達州 Astor 社群遭遇嚴重洪災後，Lake County 警治辦公室派員操作無人機，繪製 St. Johns 河氾濫影響社群的地圖。無人機於週五在河面上空飛行，拍攝淹水範圍影像，協助官員瞭解洪水侵入範圍，並作為未來調整社群防災規劃的參考。",
+  "source": "WSVN 7News",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-11-29",
+  "published": "2026-11-29T14:25+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
  "https://www.agdaily.com/ffa/national-ffa-endorses-drone-competitions-students": {
   "id": "6df62c3ffb5a",
   "url": "https://www.agdaily.com/ffa/national-ffa-endorses-drone-competitions-students",
@@ -2952,6 +3377,22 @@
   "category": "education",
   "date": "2026-12-10",
   "published": "2026-12-10T18:03+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://www.thehindubusinessline.com/info-tech/indrajaalunveils-ai-commander-for-autonomous-air-defence-against-drones/article71772383.ece": {
+  "id": "688572d62462",
+  "url": "https://www.thehindubusinessline.com/info-tech/indrajaalunveils-ai-commander-for-autonomous-air-defence-against-drones/article71772383.ece",
+  "title_orig": "Indrajaal unveils AI commander for autonomous air defence against drones",
+  "title_zh": "印度 Indrajaal 發布 AI 指揮官，強化自動化反無人機防禦",
+  "summary_zh": "印度海得拉巴防禦科技公司 Indrajaal Drone Defence，於年度防禦科技展 Indrajaal ASTRA 2026 發布名為 Indra 的 AI 指揮官系統。該系統可同時指揮數百架攔截機，應對無人機群攻擊，並採用六層防護架構，建立自動化防禦邊界，人類指揮官仍保留致命武力使用許可權。",
+  "source": "The Hindu BusinessLine",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-03",
+  "published": "2026-12-03T03:19+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
@@ -3064,22 +3505,6 @@
   "category": "industry",
   "date": "2026-12-23",
   "published": "2026-12-23T11:54+08:00",
-  "translated": true,
-  "model": "groq::openai/gpt-oss-120b"
- },
- "https://www.msn.com/en-in/news/other/russian-airspace-incursions-rattle-europe-as-suspected-drone-crashes-in-moldova/ar-AA2kqknG": {
-  "id": "9ba6ea97ae86",
-  "url": "https://www.msn.com/en-in/news/other/russian-airspace-incursions-rattle-europe-as-suspected-drone-crashes-in-moldova/ar-AA2kqknG",
-  "title_orig": "Russian airspace incursions rattle Europe as suspected drone crashes in Moldova",
-  "title_zh": "俄羅斯無人機侵入歐洲領空 疑似在摩爾多瓦墜毀",
-  "summary_zh": "近期俄羅斯無人機多次違反波蘭領空，最新一起疑似在摩爾多瓦墜毀的事件再次引發歐洲安全憂慮。北約鄰近烏克蘭的成員國呼籲加強防空與反無人機系統，以因應俄羅斯的無人機與導彈威脅。",
-  "source": "Times Now",
-  "feed": "Bing News",
-  "lang": "en",
-  "region": "國際",
-  "category": "global",
-  "date": "2026-12-27",
-  "published": "2026-12-27T17:29+08:00",
   "translated": true,
   "model": "groq::openai/gpt-oss-120b"
  },
@@ -3208,6 +3633,22 @@
   "category": "global",
   "date": "2026-12-23",
   "published": "2026-12-23T12:21+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://www.msn.com/en-us/technology/aviation/the-101st-airborne-is-turning-recon-drones-into-bomb-droppers/ar-AA2kqhBO": {
+  "id": "fe8ac190e318",
+  "url": "https://www.msn.com/en-us/technology/aviation/the-101st-airborne-is-turning-recon-drones-into-bomb-droppers/ar-AA2kqhBO",
+  "title_orig": "The 101st Airborne is turning recon drones into bomb droppers",
+  "title_zh": "美軍第101空降師將偵察無人機改裝為投彈機",
+  "summary_zh": "美國第101空降師獵犬連，於11月2日至8日在肯塔基州坎貝爾堡進行實彈訓練，士兵使用商用釋放套件，從偵察無人機投下煙霧與爆炸彈藥，展示將商用無人機轉為攻擊平臺的戰術應用。",
+  "source": "SOFREP",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-27",
+  "published": "2026-12-27T17:00+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
