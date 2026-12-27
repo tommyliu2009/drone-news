@@ -31,7 +31,7 @@
  },
  "Bing News（台灣）：無人機 巡檢": {
   "http": 200,
-  "items": 8,
+  "items": 4,
   "ok": true
  },
  "Bing News（台灣）：無人機 救災": {
@@ -46,7 +46,7 @@
  },
  "Bing News（台灣）：無人機 考照": {
   "http": 200,
-  "items": 11,
+  "items": 10,
   "ok": true
  },
  "Bing News（台灣）：無人機 競賽": {
@@ -61,7 +61,7 @@
  },
  "Bing News（台灣）：無人機 學校": {
   "http": 200,
-  "items": 8,
+  "items": 7,
   "ok": true
  },
  "Bing News（台灣）：無人機 法規": {
@@ -91,7 +91,7 @@
  },
  "Bing News（台灣）：無人機 測繪": {
   "http": 200,
-  "items": 5,
+  "items": 7,
   "ok": true
  },
  "Bing News（台灣）：無人機 供應鏈": {
@@ -111,12 +111,12 @@
  },
  "Bing News（國際）：drone industry": {
   "http": 200,
-  "items": 10,
+  "items": 12,
   "ok": true
  },
  "Bing News（國際）：commercial drone": {
   "http": 200,
-  "items": 8,
+  "items": 10,
   "ok": true
  },
  "Bing News（國際）：drone delivery": {
@@ -136,7 +136,7 @@
  },
  "Bing News（國際）：drone education": {
   "http": 200,
-  "items": 6,
+  "items": 12,
   "ok": true
  },
  "Bing News（國際）：drone training": {
@@ -146,17 +146,17 @@
  },
  "Bing News（國際）：drone competition students": {
   "http": 200,
-  "items": 11,
+  "items": 10,
   "ok": true
  },
  "Bing News（國際）：counter-drone": {
   "http": 200,
-  "items": 10,
+  "items": 8,
   "ok": true
  },
  "Bing News（國際）：drone regulation FAA": {
   "http": 200,
-  "items": 4,
+  "items": 9,
   "ok": true
  },
  "Bing News（國際）：drone startup funding": {
@@ -166,12 +166,12 @@
  },
  "Bing News（國際）：drone mapping": {
   "http": 200,
-  "items": 9,
+  "items": 7,
   "ok": true
  },
  "Bing News（國際）：drone rescue": {
   "http": 200,
-  "items": 6,
+  "items": 7,
   "ok": true
  },
  "Bing News（國際）：low altitude economy drone": {
@@ -181,12 +181,12 @@
  },
  "Bing News（國際）：autonomous drone AI": {
   "http": 200,
-  "items": 12,
+  "items": 11,
   "ok": true
  },
  "Bing News（國際）：drone Japan": {
   "http": 200,
-  "items": 9,
+  "items": 12,
   "ok": true
  },
  "Bing News（國際）：drone Korea": {
@@ -196,7 +196,7 @@
  },
  "Bing News（國際）：drone Europe": {
   "http": 200,
-  "items": 12,
+  "items": 11,
   "ok": true
  },
  "Google News：無人機": {
@@ -245,13 +245,16 @@
   "ok": true
  },
  "_run": {
-  "at": "2026-12-28 04:24",
-  "candidates": 478,
-  "new_candidates": 89,
-  "added": 0,
-  "dropped": 0,
-  "total": 141,
-  "models": {},
+  "at": "2026-12-28 04:29",
+  "candidates": 486,
+  "new_candidates": 93,
+  "added": 68,
+  "dropped": 12,
+  "total": 194,
+  "models": {
+   "groq::openai/gpt-oss-120b": 7,
+   "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b": 13
+  },
   "removed_old": 0
  }
 }
