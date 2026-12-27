@@ -2638,5 +2638,21 @@
   "category": "industry",
   "model": "groq::openai/gpt-oss-120b",
   "at": "2026-12-28 05:35"
+ },
+ "c7256514a441": {
+  "title_zh": "烏克蘭 SkyFall 推出新偵察無人機 Shrike Selena 取代 DJI Mavic 與 Matrice",
+  "summary_zh": "烏克蘭無人機製造商 SkyFall 於 12 月 23 日公佈新偵察機 Shrike Selena，旨在取代中國 DJI 的 Mavic 與 Matrice 系列。該機可續航 90 分鐘、抗電磁幹擾且不依賴 GPS，已在烏軍測試，月產能最高可達 5 萬架，起價約 195,000 赫裡夫尼亞（約 4,321 美元），顯示烏克蘭加速自主防衛技術的決心。",
+  "relevant": "yes",
+  "category": "industry",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:37"
+ },
+ "493bcc8783dd": {
+  "title_zh": "美軍發布新反無人機作戰手冊 精要摘錄自烏克蘭等衝突經驗",
+  "summary_zh": "美國軍方最新釋出《反無人機作戰基礎手冊》，彙整烏克蘭及其他當前衝突中的無人機戰爭教訓，提供作戰原則、偵測與幹擾技術指引，協助部隊提升對抗敵方無人機的能力。",
+  "relevant": "yes",
+  "category": "industry",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:37"
  }
 }

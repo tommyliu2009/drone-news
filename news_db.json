@@ -3772,6 +3772,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://www.yahoo.com/news/world/articles/ukraine-develops-drone-replace-chinas-131343989.html": {
+  "id": "c7256514a441",
+  "url": "https://www.yahoo.com/news/world/articles/ukraine-develops-drone-replace-chinas-131343989.html",
+  "title_orig": "Ukraine develops new drone to replace China's DJI Mavic, Matrice",
+  "title_zh": "烏克蘭 SkyFall 推出新偵察無人機 Shrike Selena 取代 DJI Mavic 與 Matrice",
+  "summary_zh": "烏克蘭無人機製造商 SkyFall 於 12 月 23 日公佈新偵察機 Shrike Selena，旨在取代中國 DJI 的 Mavic 與 Matrice 系列。該機可續航 90 分鐘、抗電磁干擾且不依賴 GPS，已在烏軍測試，月產能最高可達 5 萬架，起價約 195,000 赫裡夫尼亞（約 4,321 美元），顯示烏克蘭加速自主防衛技術的決心。",
+  "source": "Yahoo",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-23",
+  "published": "2026-12-23T13:13+08:00",
+  "translated": true,
+  "model": "groq::openai/gpt-oss-120b"
+ },
  "https://www.slashgear.com/2354069/amazon-new-partner-drone-delivery-early-2027": {
   "id": "b8d46c5704d6",
   "url": "https://www.slashgear.com/2354069/amazon-new-partner-drone-delivery-early-2027",
@@ -4185,6 +4201,22 @@
   "category": "industry",
   "date": "2026-12-19",
   "published": "2026-12-19T23:12+08:00",
+  "translated": true,
+  "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://www.msn.com/en-us/technology/aviation/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/ar-AA2kdtVC": {
+  "id": "493bcc8783dd",
+  "url": "https://www.msn.com/en-us/technology/aviation/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/ar-AA2kdtVC",
+  "title_orig": "The US military just released a new counter-drone handbook. Here are the highlights.",
+  "title_zh": "美軍發布新反無人機作戰手冊 精要摘錄自烏克蘭等衝突經驗",
+  "summary_zh": "美國軍方最新釋出《反無人機作戰基礎手冊》，彙整烏克蘭及其他當前衝突中的無人機戰爭教訓，提供作戰原則、偵測與干擾技術指引，協助部隊提升對抗敵方無人機的能力。",
+  "source": "Military Times",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-23",
+  "published": "2026-12-23T17:43+08:00",
   "translated": true,
   "model": "groq::openai/gpt-oss-120b"
  },

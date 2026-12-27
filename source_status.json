@@ -21,7 +21,7 @@
  },
  "Bing News（台灣）：無人機 農業": {
   "http": 200,
-  "items": 8,
+  "items": 9,
   "ok": true
  },
  "Bing News（台灣）：無人機 物流": {
@@ -71,7 +71,7 @@
  },
  "Bing News（台灣）：無人機 國防": {
   "http": 200,
-  "items": 11,
+  "items": 8,
   "ok": true
  },
  "Bing News（台灣）：無人載具": {
@@ -111,7 +111,7 @@
  },
  "Bing News（國際）：drone industry": {
   "http": 200,
-  "items": 12,
+  "items": 10,
   "ok": true
  },
  "Bing News（國際）：commercial drone": {
@@ -141,7 +141,7 @@
  },
  "Bing News（國際）：drone training": {
   "http": 200,
-  "items": 4,
+  "items": 10,
   "ok": true
  },
  "Bing News（國際）：drone competition students": {
@@ -156,7 +156,7 @@
  },
  "Bing News（國際）：drone regulation FAA": {
   "http": 200,
-  "items": 10,
+  "items": 9,
   "ok": true
  },
  "Bing News（國際）：drone startup funding": {
@@ -171,7 +171,7 @@
  },
  "Bing News（國際）：drone rescue": {
   "http": 200,
-  "items": 7,
+  "items": 6,
   "ok": true
  },
  "Bing News（國際）：low altitude economy drone": {
@@ -181,12 +181,12 @@
  },
  "Bing News（國際）：autonomous drone AI": {
   "http": 200,
-  "items": 12,
+  "items": 11,
   "ok": true
  },
  "Bing News（國際）：drone Japan": {
   "http": 200,
-  "items": 12,
+  "items": 9,
   "ok": true
  },
  "Bing News（國際）：drone Korea": {
@@ -196,7 +196,7 @@
  },
  "Bing News（國際）：drone Europe": {
   "http": 200,
-  "items": 11,
+  "items": 10,
   "ok": true
  },
  "Google News：無人機": {
@@ -245,14 +245,14 @@
   "ok": true
  },
  "_run": {
-  "at": "2026-12-28 05:35",
-  "candidates": 485,
-  "new_candidates": 17,
-  "added": 6,
-  "dropped": 5,
-  "total": 246,
+  "at": "2026-12-28 05:37",
+  "candidates": 480,
+  "new_candidates": 7,
+  "added": 2,
+  "dropped": 2,
+  "total": 248,
   "models": {
-   "groq::openai/gpt-oss-120b": 3
+   "groq::openai/gpt-oss-120b": 1
   },
   "removed_old": 0
  }
