@@ -74,6 +74,10 @@
    {
     "source": "news.nextapple",
     "url": "https://news.nextapple.com/local/20261218/CCCDB3F952DBE4F08EFDBD54B18625A2"
+   },
+   {
+    "source": "中華新聞雲",
+    "url": "https://www.cdns.com.tw/articles/1507562"
    }
   ]
  },
@@ -302,6 +306,22 @@
   "category": "global",
   "date": "2026-12-07",
   "published": "2026-12-07T21:52+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://udn.com/news/story/10930/9959696": {
+  "id": "5994ea82fd24",
+  "url": "https://udn.com/news/story/10930/9959696",
+  "title_orig": "國防預算愈編愈多、裝備卻沒到？馬文君：別拿抗中保台當遮羞布",
+  "title_zh": "馬文君批國防預算不斷擴編卻未交付無人機 指責採購與驗收機制漏洞",
+  "summary_zh": "立委馬文君回應民進黨指控在野黨削減無人機預算，指出凍結不等於刪除，且明年無人機預算已逾千億元。她批評政府在裝置未交貨、測試未透過的情況下仍編列新預算，並質疑亞拓、航見科技的中國晶片來源，要求加強非紅供應鏈審查與採購驗收機制。",
+  "source": "聯合新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-24",
+  "published": "2026-12-24T11:12+08:00",
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
  },
@@ -990,6 +1010,22 @@
   "category": "global",
   "date": "2026-12-26",
   "published": "2026-12-26T02:21+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://www.suasnews.com/2026/12/resilienx-behind-2-of-the-faas-3-surveillance-data-service-approvals-explains-what-it-takes-to-bring-routine-drone-operations-to-any-city-or-region": {
+  "id": "a281c3cc2fce",
+  "url": "https://www.suasnews.com/2026/12/resilienx-behind-2-of-the-faas-3-surveillance-data-service-approvals-explains-what-it-takes-to-bring-routine-drone-operations-to-any-city-or-region",
+  "title_orig": "ResilienX, Behind 2 of the FAA’s 3 Surveillance Data Service Approvals, Explains What It Takes to Bring Routine Drone Operations to Any City or Region",
+  "title_zh": "FAA 核准塔爾薩市無人機監測系統，ResilienX 技術助推低空經濟發展",
+  "summary_zh": "美國聯邦航空總署（FAA）核准俄克拉荷馬州塔爾薩市的「安全自主回饋與評估測試平臺」（SAFE-T），成為全美首個城市級無人機空域感知系統。該系統由 ResilienX 提供低空空域感知資料交換平臺技術，並與當地企業 meerir 合作開發技術藍圖。塔爾薩創新實驗室表示，這項核准為無人機公司在城市運營提供了明確路徑，移除了主要障礙，有助於吸引就業與投資，推動當地無人機產業發展。",
+  "source": "sUAS News",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-09",
+  "published": "2026-12-09T05:59+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
@@ -2220,6 +2256,22 @@
   "translated": false,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://www.intellinews.com/europe-must-prepare-for-a-war-economy-as-finland-shoots-down-suspected-drone-fiia": {
+  "id": "c7a60ba10042",
+  "url": "https://www.intellinews.com/europe-must-prepare-for-a-war-economy-as-finland-shoots-down-suspected-drone-fiia",
+  "title_orig": "Europe must prepare for a war economy as Finland shoots down suspected drone – FIIA",
+  "title_zh": "芬蘭擊落可疑無人機 專家籲歐洲備戰經濟",
+  "summary_zh": "芬蘭空軍12月23日擊落一架越過東部邊界進入中芬蘭上空的可疑無人機或飛彈，為1944年以來首次在本土擊落不明物體。兩架F/A-18黃蜂式戰機跟蹤該物體，並在哈夫卡馬基附近開火擊落，防長哈卡寧依據領土監視法授權使用武力。防衛部門尚未確認物體來源，邊境衛隊已展開初步調查。芬蘭國際事務研究所指出，在本土作戰的國家平均國內生產毛額將減少近10%，恢復約需12年，專家認為歐洲應為戰爭經濟做準備。",
+  "source": "bne IntelliNews",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-24",
+  "published": "2026-12-24T12:43+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
  "https://www.uzdaily.uz/en/uzbekistan-agrees-with-us-firm-to-introduce-agricultural-drones": {
   "id": "9d270d5bcba6",
   "url": "https://www.uzdaily.uz/en/uzbekistan-agrees-with-us-firm-to-introduce-agricultural-drones",
@@ -2402,6 +2454,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://www.chinatimes.com/newspapers/20261221000173-260202": {
+  "id": "050d49c98c5e",
+  "url": "https://www.chinatimes.com/newspapers/20261221000173-260202",
+  "title_orig": "無人載具三標案 春節前決戰",
+  "title_zh": "國防部三大百億無人機／無人船標案 春節前激烈競標",
+  "summary_zh": "農曆春節前，無人機與無人船業者正爭奪國防部三項總值逾百億的標案。海軍智慧垂直起降型無人機標案金額約360億元，預計明年編列137.68億元採購110架，投標截止日為12月23日。業者雖預估正常獲利超過1成，但因競爭激烈及後續維保驗收要求，部分得標案利潤可能被壓低至3%至5%。漢翔等三至四家臺廠正積極備標，視取得指標案為首要目標，並期待後續國防部釋單與海外訂單帶來更大收益。",
+  "source": "中時新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-21",
+  "published": "2026-12-21T00:00+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b"
+ },
  "https://www.baltimoresun.com/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions": {
   "id": "6f86839d872e",
   "url": "https://www.baltimoresun.com/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
@@ -2465,6 +2533,22 @@
   "published": "2026-12-14T02:46+08:00",
   "translated": false,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://www.idn.com.tw/news/news_content.aspx?artid=20261009hsieh002": {
+  "id": "b7c9e187afe8",
+  "url": "https://www.idn.com.tw/news/news_content.aspx?artid=20261009hsieh002",
+  "title_orig": "無人機研發補助擴大 經部核定27案",
+  "title_zh": "經濟部擴大無人機研發補助 27案核定 總額約7.8億",
+  "summary_zh": "經濟部於2026年12月28日宣佈，將「無人機前瞻技術研發與國際商機加速補助計畫」擴大至27案，補助金額約新臺幣7.8億元。漢翔獲最高1億元補助，用於開發具無GPS導航、韌性通訊與自主控制的高承載物流無人機。計畫從去年關鍵晶片補助基礎延伸，支援整機、飛導控、載重、通訊、動力等關鍵技術，促進整機與零元件業者合作，提升產品成熟度與國內供應鏈自主性。全國共收到49件申請，核准率約55%。",
+  "source": "自立晚报",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-13",
+  "published": "2026-12-13T00:00+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b"
  },
  "https://www.asahi.com/ajw/articles/17125087": {
   "id": "5e14b20c604e",
@@ -2838,6 +2922,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://sc.people.com.cn/BIG5/n2/2026/1221/c345167-41784920.html": {
+  "id": "d83f58285eb7",
+  "url": "https://sc.people.com.cn/BIG5/n2/2026/1221/c345167-41784920.html",
+  "title_orig": "高海拔光伏怎麼安全建設？成都院用無人機+AI巡檢破解",
+  "title_zh": "成都院以無人機＋AI巡檢破解高海拔光伏建設安全難題",
+  "summary_zh": "中國電建成都勘測設計研究院於12月21日完成《光伏專案無人機吊裝及AI巡檢安全管控體系構建與實踐》，獲中國電力行業安全管理成果肯定，並在IEIIC國際具身智慧創新大賽全球總決賽奪得優勝獎。該體系結合無人機吊裝與人工智慧巡檢，針對高海拔光伏電站的安全與品質管控提供解決方案，提升建設效率與安全性。",
+  "source": "人民網四川頻道",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "application",
+  "date": "2026-12-21",
+  "published": "2026-12-21T00:00+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b"
+ },
  "https://ec.ltn.com.tw/article/breakingnews/5676023": {
   "id": "075a87c13595",
   "url": "https://ec.ltn.com.tw/article/breakingnews/5676023",
@@ -3170,6 +3270,22 @@
   "translated": true,
   "model": "groq::openai/gpt-oss-120b"
  },
+ "https://aviationweek.com/business-aviation/aircraft-propulsion/tulsa-eyes-replicable-model-shared-drone-infrastructure": {
+  "id": "32a1402f9e07",
+  "url": "https://aviationweek.com/business-aviation/aircraft-propulsion/tulsa-eyes-replicable-model-shared-drone-infrastructure",
+  "title_orig": "Tulsa Eyes Replicable Model For Shared Drone Infrastructure",
+  "title_zh": "塔爾薩市無人機共享基礎建設模式可供其他城市參考",
+  "summary_zh": "俄克拉荷馬州塔爾薩市新獲 FAA 核准的監測網路，可為希望吸引商業無人機運營商的城市提供藍圖。透過「安全自主回饋與評估測試平臺」（SAFE-T），城市無需讓每家公司自行投資地面基礎建設，即可共享無人機基礎設施。此模式有助於降低商業無人機運營的門檻，推動低空經濟發展。",
+  "source": "Aviation Week Network",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-14",
+  "published": "2026-12-14T09:38+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
  "https://www.msn.com/zh-tw/%E6%8A%80%E8%A1%93/%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7/%E7%B2%BE%E9%81%B8-%E5%8F%B0%E7%81%A3%E7%84%A1%E4%BA%BA%E6%A9%9F%E4%B8%80%E6%97%A6%E9%87%8F%E7%94%A2-%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%90%8C%E7%9A%84%E6%95%85%E4%BA%8B-ai%E8%9C%82%E7%BE%A4%E6%AF%AB%E7%A7%92%E5%AE%9A%E7%94%9F%E6%AD%BB-%E6%99%B6%E7%89%87%E7%AE%97%E5%8A%9B%E6%B1%BA%E5%8B%9D%E8%B2%A0-%E6%98%8E%E5%B1%85%E6%AD%A3%E6%8F%AD-%E4%B8%AD%E5%85%B1%E5%8D%A1%E5%BE%97%E4%BD%8F%E5%92%8C%E5%B9%B3-%E5%8D%A1%E4%B8%8D%E4%BD%8F%E9%96%8B%E6%88%B0-%E6%98%8E%E5%B1%85%E6%AD%A3-%E5%8A%89%E5%AF%B6%E5%82%91-%E5%AF%B6%E5%82%91%E6%80%8E%E9%BA%BC%E8%AA%AA/vi-AA2kgSBN": {
   "id": "3c9f547c0287",
   "url": "https://www.msn.com/zh-tw/%E6%8A%80%E8%A1%93/%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7/%E7%B2%BE%E9%81%B8-%E5%8F%B0%E7%81%A3%E7%84%A1%E4%BA%BA%E6%A9%9F%E4%B8%80%E6%97%A6%E9%87%8F%E7%94%A2-%E5%B0%B1%E6%98%AF%E4%B8%8D%E5%90%8C%E7%9A%84%E6%95%85%E4%BA%8B-ai%E8%9C%82%E7%BE%A4%E6%AF%AB%E7%A7%92%E5%AE%9A%E7%94%9F%E6%AD%BB-%E6%99%B6%E7%89%87%E7%AE%97%E5%8A%9B%E6%B1%BA%E5%8B%9D%E8%B2%A0-%E6%98%8E%E5%B1%85%E6%AD%A3%E6%8F%AD-%E4%B8%AD%E5%85%B1%E5%8D%A1%E5%BE%97%E4%BD%8F%E5%92%8C%E5%B9%B3-%E5%8D%A1%E4%B8%8D%E4%BD%8F%E9%96%8B%E6%88%B0-%E6%98%8E%E5%B1%85%E6%AD%A3-%E5%8A%89%E5%AF%B6%E5%82%91-%E5%AF%B6%E5%82%91%E6%80%8E%E9%BA%BC%E8%AA%AA/vi-AA2kgSBN",
@@ -3429,6 +3545,22 @@
   "category": "industry",
   "date": "2026-12-27",
   "published": "2026-12-27T01:00+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://www.centraloregondaily.com/news/consumer/drone-delivery-startup-zipline-valued-at-21-5-billion-in-latest-funding-round/article_bcde4406-4997-5128-a67c-ac37d9548019.html": {
+  "id": "4656f8e4d8b5",
+  "url": "https://www.centraloregondaily.com/news/consumer/drone-delivery-startup-zipline-valued-at-21-5-billion-in-latest-funding-round/article_bcde4406-4997-5128-a67c-ac37d9548019.html",
+  "title_orig": "Drone delivery startup Zipline valued at $21.5 billion in latest funding round",
+  "title_zh": "無人機配送新創 Zipline 最新融資估值達 215 億美元",
+  "summary_zh": "美國無人機配送新創 Zipline 完成最新一輪 15 億美元融資，融資後估值達 215 億美元，較今年早前的 76 億美元大幅成長。本輪融資由 Paradigm、WCM Investment Management 與 Layer Global 領投，Uber、Tiger Global 與 J.P. Morgan 等也參與投資。公司計畫將資金用於擴大美國製造產能、僱用更多員工，並發展全國性無人機配送網路。",
+  "source": "Central Oregon Daily",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-24",
+  "published": "2026-12-24T00:00+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
@@ -3969,5 +4101,21 @@
   "published": "2026-12-27T16:36+08:00",
   "translated": true,
   "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://www.msn.com/en-us/technology/general/agricultural-drone-factory-moving-into-former-belleville-middle-school/ar-AA2jMO1O": {
+  "id": "b9a9fe251c21",
+  "url": "https://www.msn.com/en-us/technology/general/agricultural-drone-factory-moving-into-former-belleville-middle-school/ar-AA2jMO1O",
+  "title_orig": "Agricultural drone factory moving into former Belleville middle school",
+  "title_zh": "農用無人機工廠進駐貝爾維爾舊中學",
+  "summary_zh": "農用無人機公司Elevon Aerial Ag將工廠遷入貝爾維爾一所舊中學，總裁詹姆斯·拉弗蒂表示，公司需要更多空間擴充業務。這顯示農業無人機產業持續成長，帶動當地裝置製造與應用發展。",
+  "source": "Belleville News-Democrat",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-17",
+  "published": "2026-12-17T11:00+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  }
 }
