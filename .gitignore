@@ -1,0 +1,5 @@
+__pycache__/
+*.log
+.shot*.png
+probe*
+review.txt

@@ -1,0 +1,257 @@
+{
+ "Bing News（台灣）：無人機": {
+  "http": 200,
+  "items": 12,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 產業": {
+  "http": 200,
+  "items": 12,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 補助": {
+  "http": 200,
+  "items": 9,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 標案": {
+  "http": 200,
+  "items": 11,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 農業": {
+  "http": 200,
+  "items": 10,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 物流": {
+  "http": 200,
+  "items": 2,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 巡檢": {
+  "http": 200,
+  "items": 8,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 救災": {
+  "http": 200,
+  "items": 11,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 課程": {
+  "http": 200,
+  "items": 12,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 考照": {
+  "http": 200,
+  "items": 11,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 競賽": {
+  "http": 200,
+  "items": 11,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 培訓": {
+  "http": 200,
+  "items": 12,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 學校": {
+  "http": 200,
+  "items": 8,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 法規": {
+  "http": 200,
+  "items": 7,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 國防": {
+  "http": 200,
+  "items": 11,
+  "ok": true
+ },
+ "Bing News（台灣）：無人載具": {
+  "http": 200,
+  "items": 12,
+  "ok": true
+ },
+ "Bing News（台灣）：低空經濟": {
+  "http": 200,
+  "items": 12,
+  "ok": true
+ },
+ "Bing News（台灣）：反無人機": {
+  "http": 200,
+  "items": 12,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 測繪": {
+  "http": 200,
+  "items": 5,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 供應鏈": {
+  "http": 200,
+  "items": 11,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 商機": {
+  "http": 200,
+  "items": 11,
+  "ok": true
+ },
+ "Bing News（台灣）：無人機 產學": {
+  "http": 200,
+  "items": 10,
+  "ok": true
+ },
+ "Bing News（國際）：drone industry": {
+  "http": 200,
+  "items": 10,
+  "ok": true
+ },
+ "Bing News（國際）：commercial drone": {
+  "http": 200,
+  "items": 8,
+  "ok": true
+ },
+ "Bing News（國際）：drone delivery": {
+  "http": 200,
+  "items": 12,
+  "ok": true
+ },
+ "Bing News（國際）：agricultural drone": {
+  "http": 200,
+  "items": 11,
+  "ok": true
+ },
+ "Bing News（國際）：drone inspection": {
+  "http": 200,
+  "items": 10,
+  "ok": true
+ },
+ "Bing News（國際）：drone education": {
+  "http": 200,
+  "items": 6,
+  "ok": true
+ },
+ "Bing News（國際）：drone training": {
+  "http": 200,
+  "items": 10,
+  "ok": true
+ },
+ "Bing News（國際）：drone competition students": {
+  "http": 200,
+  "items": 11,
+  "ok": true
+ },
+ "Bing News（國際）：counter-drone": {
+  "http": 200,
+  "items": 10,
+  "ok": true
+ },
+ "Bing News（國際）：drone regulation FAA": {
+  "http": 200,
+  "items": 4,
+  "ok": true
+ },
+ "Bing News（國際）：drone startup funding": {
+  "http": 200,
+  "items": 11,
+  "ok": true
+ },
+ "Bing News（國際）：drone mapping": {
+  "http": 200,
+  "items": 9,
+  "ok": true
+ },
+ "Bing News（國際）：drone rescue": {
+  "http": 200,
+  "items": 6,
+  "ok": true
+ },
+ "Bing News（國際）：low altitude economy drone": {
+  "http": 200,
+  "items": 10,
+  "ok": true
+ },
+ "Bing News（國際）：autonomous drone AI": {
+  "http": 200,
+  "items": 12,
+  "ok": true
+ },
+ "Bing News（國際）：drone Japan": {
+  "http": 200,
+  "items": 9,
+  "ok": true
+ },
+ "Bing News（國際）：drone Korea": {
+  "http": 200,
+  "items": 12,
+  "ok": true
+ },
+ "Bing News（國際）：drone Europe": {
+  "http": 200,
+  "items": 12,
+  "ok": true
+ },
+ "Google News：無人機": {
+  "http": 503,
+  "items": 0,
+  "ok": false
+ },
+ "Google News：無人機 課程 OR 無人機 競賽 OR 無人機 培訓": {
+  "http": 503,
+  "items": 0,
+  "ok": false
+ },
+ "Google News：drone industry": {
+  "http": 503,
+  "items": 0,
+  "ok": false
+ },
+ "Google News：drone delivery OR agricultural drone": {
+  "http": 503,
+  "items": 0,
+  "ok": false
+ },
+ "DroneDJ": {
+  "http": 200,
+  "items": 25,
+  "ok": true
+ },
+ "DroneLife": {
+  "http": 200,
+  "items": 10,
+  "ok": true
+ },
+ "sUAS News": {
+  "http": 200,
+  "items": 10,
+  "ok": true
+ },
+ "Unmanned Airspace": {
+  "http": 200,
+  "items": 10,
+  "ok": true
+ },
+ "DroneXL": {
+  "http": 200,
+  "items": 30,
+  "ok": true
+ },
+ "_run": {
+  "at": "2026-12-28 04:24",
+  "candidates": 478,
+  "new_candidates": 89,
+  "added": 0,
+  "dropped": 0,
+  "total": 141,
+  "models": {},
+  "removed_old": 0
+ }
+}
