@@ -2590,5 +2590,53 @@
   "category": "industry",
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b",
   "at": "2026-12-28 05:32"
+ },
+ "30cdd1d4adf9": {
+  "title_zh": "屏東無人機航空嘉年華盛大登場 免費體驗定翼、FPV與無人機足球",
+  "summary_zh": "2026年12月19日至20日，屏東縣於遙控無人機飛行場舉辦無人機航空嘉年華，推出定翼無人機操控、FPV穿越機與無人機足球三大免費體驗，並展示消防、警政、智慧農業等六大局處的跨域應用。活動同時擴大訓練場域，提升大型無人機考照與產業交流，旨在推動屏東低空經濟與科技治理。",
+  "relevant": "yes",
+  "category": "industry",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:35"
+ },
+ "fff02afc514f": {
+  "title_zh": "AI 於一秒內重新規劃 Green Wolf 無人機航線 英國防務雜誌報導",
+  "summary_zh": "英國防務雜誌報導，Hivemind 自主控制軟體在 L3Harris 的 Green Wolf 無人機上測試，於軍事演練中於飛行中即時改變搜尋區域，系統在不到一秒即規劃新航線並完成多條路徑。此軟體於六月與 L3Harris 整合，並在同月的大型空海演練中執行多次一小時飛行任務，搭配 DiSCO 雲端電磁戰場管理系統定位模擬敵方雷達發射器。",
+  "relevant": "yes",
+  "category": "industry",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:35"
+ },
+ "7a0997ce91b3": {
+  "title_zh": "無人機噪音與土地所有權：低空空域的法律爭議",
+  "summary_zh": "文章探討無人機在住宅低空持續盤旋所產生的噪音與土地所有權衝突。雖然所有權不會無限制向上延伸，但根據美國最高法院 1946 年的 Causby 案例，所有人對接近地面的低空空域仍有受保護利益。現行 FAA 第 107 部分規定 400 英尺上限並未解決私人空域與公共航道的界線，導致噪音與隱私糾紛缺乏明確法律依據。",
+  "relevant": "yes",
+  "category": "industry",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:35"
+ },
+ "b32456a52bdc": {
+  "title_zh": "AI 引導攔截無人機正面擊落俄羅斯 Geran-5，烏克蘭稱",
+  "summary_zh": "烏克蘭防部於 12 月 8 日表示，美烏公司 Perennial Autonomy 開發的 AI 引導攔截無人機 Merops AS4 成功正面擊落俄羅斯 Geran-5 噴射無人機。此攔截方式不同於傳統從後方追擊，需 AI 在極短時間內完成目標偵測、預測交會點與航向調整。影片由烏克蘭國防科技集團 Brave1 公佈，未透露具體作戰時間與地點。",
+  "relevant": "yes",
+  "category": "industry",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:35"
+ },
+ "0ea7cdb57451": {
+  "title_zh": "美軍發布新指南 防範重達1,320磅無人機",
+  "summary_zh": "美國軍方於近日釋出《防禦無人機作業手冊》，針對重量最高1,320磅（約600公斤）的無人機提供指揮官與操作人員的防禦策略與程式，協助部隊在戰場上有效應對各類大型無人機威脅。",
+  "relevant": "yes",
+  "category": "industry",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:35"
+ },
+ "ef62e05f0c7b": {
+  "title_zh": "南卡羅來納州新無人機法規1月1日生效 禁飛監獄、軍事基地等",
+  "summary_zh": "南卡羅來納州於2024年1月1日正式實施新無人機法規，未經許可在監獄、監所或軍事基地1500英尺內飛行即構成犯罪，違規走私無人機更列為重罪，旨在加強公共安全與國防設施保護。",
+  "relevant": "yes",
+  "category": "industry",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:35"
  }
 }

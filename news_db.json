@@ -2350,7 +2350,13 @@
   "date": "2026-12-19",
   "published": "2026-12-19T15:27+08:00",
   "translated": false,
-  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "also": [
+   {
+    "source": "新頭條新聞",
+    "url": "https://www.thehubnews.net/archives/697478"
+   }
+  ]
  },
  "https://news.586.com.tw/2026/12/665876": {
   "id": "a5b2304fcc42",
@@ -3082,6 +3088,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://www.yahoo.com/news/us/articles/drone-noise-pollution-rights-property-165208267.html": {
+  "id": "7a0997ce91b3",
+  "url": "https://www.yahoo.com/news/us/articles/drone-noise-pollution-rights-property-165208267.html",
+  "title_orig": "Drone Noise Pollution and the Rights of Property Owners",
+  "title_zh": "無人機噪音與土地所有權：低空空域的法律爭議",
+  "summary_zh": "文章探討無人機在住宅低空持續盤旋所產生的噪音與土地所有權衝突。雖然所有權不會無限制向上延伸，但根據美國最高法院 1946 年的 Causby 案例，所有人對接近地面的低空空域仍有受保護利益。現行 FAA 第 107 部分規定 400 英尺上限並未解決私人空域與公共航道的界線，導致噪音與隱私糾紛缺乏明確法律依據。",
+  "source": "Yahoo",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-14",
+  "published": "2026-12-14T16:52+08:00",
+  "translated": true,
+  "model": "groq::openai/gpt-oss-120b"
+ },
  "https://www.stripes.com/theaters/europe/2026-12-04/eucom-base-security-23661704.html": {
   "id": "1a1fcaafae0b",
   "url": "https://www.stripes.com/theaters/europe/2026-12-04/eucom-base-security-23661704.html",
@@ -3237,6 +3259,22 @@
   "published": "2026-12-15T16:05+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://ua.news/en/dovkolo-svitu/shi-pereplanuvav-marshrut-droniv-green-wolf-mensh-nizh-za-sekundu-uk-defence-journal": {
+  "id": "fff02afc514f",
+  "url": "https://ua.news/en/dovkolo-svitu/shi-pereplanuvav-marshrut-droniv-green-wolf-mensh-nizh-za-sekundu-uk-defence-journal",
+  "title_orig": "AI rerouted Green Wolf drones in under a second — UK Defence Journal",
+  "title_zh": "AI 於一秒內重新規劃 Green Wolf 無人機航線 英國防務雜誌報導",
+  "summary_zh": "英國防務雜誌報導，Hivemind 自主控制軟體在 L3Harris 的 Green Wolf 無人機上測試，於軍事演練中於飛行中即時改變搜尋區域，系統在不到一秒即規劃新航線並完成多條路徑。此軟體於六月與 L3Harris 整合，並在同月的大型空海演練中執行多次一小時飛行任務，搭配 DiSCO 雲端電磁戰場管理系統定位模擬敵方雷達發射器。",
+  "source": "UA.NEWS",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-27",
+  "published": "2026-12-27T16:08+08:00",
+  "translated": true,
+  "model": "groq::openai/gpt-oss-120b"
  },
  "https://www.denverpost.com/2026/12/25/the-latest-advance-in-convenience-delivery-drones-will-soon-fly-in-colorado-not-everyone-is-jazzed-about-it": {
   "id": "edf0c60a6ff4",
@@ -3515,6 +3553,22 @@
   "published": "2026-12-19T18:26+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://www.yahoo.com/news/us/articles/ai-guided-drone-takes-down-160438663.html": {
+  "id": "b32456a52bdc",
+  "url": "https://www.yahoo.com/news/us/articles/ai-guided-drone-takes-down-160438663.html",
+  "title_orig": "AI-guided drone takes down Geran-5 head-on, Ukraine says",
+  "title_zh": "AI 引導攔截無人機正面擊落俄羅斯 Geran-5，烏克蘭稱",
+  "summary_zh": "烏克蘭防部於 12 月 8 日表示，美烏公司 Perennial Autonomy 開發的 AI 引導攔截無人機 Merops AS4 成功正面擊落俄羅斯 Geran-5 噴射無人機。此攔截方式不同於傳統從後方追擊，需 AI 在極短時間內完成目標偵測、預測交會點與航向調整。影片由烏克蘭國防科技集團 Brave1 公佈，未透露具體作戰時間與地點。",
+  "source": "Yahoo",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-08",
+  "published": "2026-12-08T16:05+08:00",
+  "translated": true,
+  "model": "groq::openai/gpt-oss-120b"
  },
  "https://www.msn.com/en-us/technology/tech-companies/doordash-to-introduce-drone-delivery-in-philadelphia-other-major-us-cities/ar-AA2koaqd": {
   "id": "3b0346bc3d5c",
@@ -4099,6 +4153,38 @@
   "category": "application",
   "date": "2026-12-27",
   "published": "2026-12-27T16:36+08:00",
+  "translated": true,
+  "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://www.msn.com/en-us/technology/aviation/us-military-guide-details-defenses-against-drones-weighing-up-to-1-320-pounds/ar-AA2khFNP": {
+  "id": "0ea7cdb57451",
+  "url": "https://www.msn.com/en-us/technology/aviation/us-military-guide-details-defenses-against-drones-weighing-up-to-1-320-pounds/ar-AA2khFNP",
+  "title_orig": "US military guide details defenses against drones weighing up to 1,320 pounds",
+  "title_zh": "美軍發布新指南 防範重達1,320磅無人機",
+  "summary_zh": "美國軍方於近日釋出《防禦無人機作業手冊》，針對重量最高1,320磅（約600公斤）的無人機提供指揮官與操作人員的防禦策略與程式，協助部隊在戰場上有效應對各類大型無人機威脅。",
+  "source": "Interesting Engineering",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-24",
+  "published": "2026-12-24T18:03+08:00",
+  "translated": true,
+  "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://www.msn.com/en-us/news/other/south-carolina-s-new-drone-law-takes-effect-jan-1-here-s-what-changes/ar-AA2jWqc0": {
+  "id": "ef62e05f0c7b",
+  "url": "https://www.msn.com/en-us/news/other/south-carolina-s-new-drone-law-takes-effect-jan-1-here-s-what-changes/ar-AA2jWqc0",
+  "title_orig": "South Carolina's new drone law takes effect Jan. 1. Here's what changes",
+  "title_zh": "南卡羅來納州新無人機法規1月1日生效 禁飛監獄、軍事基地等",
+  "summary_zh": "南卡羅來納州於2024年1月1日正式實施新無人機法規，未經許可在監獄、監所或軍事基地1500英尺內飛行即構成犯罪，違規走私無人機更列為重罪，旨在加強公共安全與國防設施保護。",
+  "source": "WLTX",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-19",
+  "published": "2026-12-19T23:12+08:00",
   "translated": true,
   "model": "groq::openai/gpt-oss-120b"
  },
