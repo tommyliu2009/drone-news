@@ -11,7 +11,7 @@
  },
  "Bing News（台灣）：無人機 補助": {
   "http": 200,
-  "items": 9,
+  "items": 8,
   "ok": true
  },
  "Bing News（台灣）：無人機 標案": {
@@ -31,7 +31,7 @@
  },
  "Bing News（台灣）：無人機 巡檢": {
   "http": 200,
-  "items": 5,
+  "items": 8,
   "ok": true
  },
  "Bing News（台灣）：無人機 救災": {
@@ -46,7 +46,7 @@
  },
  "Bing News（台灣）：無人機 考照": {
   "http": 200,
-  "items": 10,
+  "items": 11,
   "ok": true
  },
  "Bing News（台灣）：無人機 競賽": {
@@ -71,7 +71,7 @@
  },
  "Bing News（台灣）：無人機 國防": {
   "http": 200,
-  "items": 8,
+  "items": 11,
   "ok": true
  },
  "Bing News（台灣）：無人載具": {
@@ -121,12 +121,12 @@
  },
  "Bing News（國際）：drone delivery": {
   "http": 200,
-  "items": 12,
+  "items": 11,
   "ok": true
  },
  "Bing News（國際）：agricultural drone": {
   "http": 200,
-  "items": 11,
+  "items": 12,
   "ok": true
  },
  "Bing News（國際）：drone inspection": {
@@ -136,12 +136,12 @@
  },
  "Bing News（國際）：drone education": {
   "http": 200,
-  "items": 7,
+  "items": 12,
   "ok": true
  },
  "Bing News（國際）：drone training": {
   "http": 200,
-  "items": 10,
+  "items": 9,
   "ok": true
  },
  "Bing News（國際）：drone competition students": {
@@ -161,7 +161,7 @@
  },
  "Bing News（國際）：drone startup funding": {
   "http": 200,
-  "items": 11,
+  "items": 8,
   "ok": true
  },
  "Bing News（國際）：drone mapping": {
@@ -171,7 +171,7 @@
  },
  "Bing News（國際）：drone rescue": {
   "http": 200,
-  "items": 6,
+  "items": 3,
   "ok": true
  },
  "Bing News（國際）：low altitude economy drone": {
@@ -186,7 +186,7 @@
  },
  "Bing News（國際）：drone Japan": {
   "http": 200,
-  "items": 9,
+  "items": 12,
   "ok": true
  },
  "Bing News（國際）：drone Korea": {
@@ -245,14 +245,14 @@
   "ok": true
  },
  "_run": {
-  "at": "2026-12-28 05:37",
-  "candidates": 480,
-  "new_candidates": 7,
-  "added": 2,
-  "dropped": 2,
-  "total": 248,
+  "at": "2026-12-28 05:39",
+  "candidates": 487,
+  "new_candidates": 15,
+  "added": 5,
+  "dropped": 3,
+  "total": 253,
   "models": {
-   "groq::openai/gpt-oss-120b": 1
+   "groq::openai/gpt-oss-120b": 2
   },
   "removed_old": 0
  }

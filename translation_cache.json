@@ -2654,5 +2654,45 @@
   "category": "industry",
   "model": "groq::openai/gpt-oss-120b",
   "at": "2026-12-28 05:37"
+ },
+ "0fa99a1158c2": {
+  "title_zh": "AI 在農業市場 2026-2034 年預估年復合成長率 20.53% 促進無人機與智慧灌溉應用",
+  "summary_zh": "根據 ResearchAndMarkets 報告，全球 AI 農業市場將由 2025 年的 68.1 億美元成長至 2034 年的 365.6 億美元，年複合成長率 20.53%。報告指出，精準農業、無人機、智慧灌溉與 AI 分析的結合是主要驅動力，協助農民提升產量、降低成本與實現永續耕作。",
+  "relevant": "yes",
+  "category": "industry",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:39"
+ },
+ "0c8430b41474": {
+  "title_zh": "DRONE VOLT 獲新訂單檢測逾150項電力聯結器",
+  "summary_zh": "法國 Villepinte 2026 年 12 月 15 日，專業民用無人機製造商 DRONE VOLT 宣佈獲得新訂單，將使用搭載 LINEOHM 系統的 LINEDRONE 檢測超過 150 個電力聯結器。此任務延伸其在大洋洲（新喀裡多尼亞）、歐洲與北美的服務，顯示其 Drone as a Service（DaaS）商業模式持續成長。LINEDRONE 能在最高 315,000 伏特的帶電電線上著陸，提供高精度診斷與裝置安裝，協助電力傳輸與配電業者以預測性維護應對全球電力需求上升的挑戰。",
+  "relevant": "yes",
+  "category": "industry",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:39"
+ },
+ "b490649a833b": {
+  "title_zh": "Valor Equity 投資 1.8 億美元於無人機新創 Auterion",
+  "summary_zh": "防務新創 Auterion 完成 1.5 億美元融資，由 Valor Equity Partners 領投，總估值達 18 億美元。資金將用於擴大生產合作夥伴關係與加速開發連結自主車輛的軟體平臺，提升其在軍事與商業無人機市場的競爭力。",
+  "relevant": "yes",
+  "category": "industry",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:39"
+ },
+ "a4ef5e2d5adf": {
+  "title_zh": "Namo Drone Didi 計畫：女性農會最高可補助 80 萬盧比購買農業無人機",
+  "summary_zh": "印度中央政府透過 Namo Drone Didi 計畫，鼓勵女性農民使用現代農業科技。計畫提供女性自助小組（SHG）最高 80 萬盧比的補助金，協助她們購買農業無人機，以提升作物監測、噴藥與產量，並促進女性在農業領域的經濟參與。",
+  "relevant": "yes",
+  "category": "application",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:39"
+ },
+ "2f8c61bbdda3": {
+  "title_zh": "日本將在硫磺山建新軍事基地 部署戰鬥機與偵察無人機",
+  "summary_zh": "日本防衛部門宣佈將在硫磺山（Iwo Jima）增設新軍事基地，未來將部署戰鬥機與偵察無人機，以加強該區域的防空與監控能力。此舉顯示日本在提升遠端作戰與低空偵察技術的戰略佈局。",
+  "relevant": "yes",
+  "category": "industry",
+  "model": "groq::openai/gpt-oss-120b",
+  "at": "2026-12-28 05:39"
  }
 }
