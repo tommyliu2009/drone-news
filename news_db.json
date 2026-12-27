@@ -146,6 +146,14 @@
    {
     "source": "Yahoo奇摩新聞",
     "url": "https://tw.news.yahoo.com/%E6%A1%83%E6%A9%9F%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%B4%85%E9%BB%83%E5%8D%80%E5%9A%B4%E7%AE%A1-%E9%81%95%E8%A6%8F%E6%9C%80%E9%AB%98%E7%BD%B0150%E8%90%AC-%E6%B2%92%E8%B5%B7%E9%A3%9B%E4%B9%9F%E6%9C%83%E8%A2%AB%E7%9B%AF%E4%B8%8A-060250758.html"
+   },
+   {
+    "source": "工商時報",
+    "url": "https://www.ctee.com.tw/news/20261226700383-431401"
+   },
+   {
+    "source": "知新聞",
+    "url": "https://www.knews.com.tw/news/752A7B594338D65491DFBBFDF4AA262D"
    }
   ]
  },
@@ -242,6 +250,28 @@
   "published": "2026-12-26T11:27+08:00",
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://udn.com/news/story/7327/9939984": {
+  "id": "a2af7ac8f2fd",
+  "url": "https://udn.com/news/story/7327/9939984",
+  "title_orig": "屏東無人機航空嘉年華19、20日舉辦 飛行展演航空迷別錯過",
+  "title_zh": "屏東無人機航空嘉年華12月19、20日熱鬧登場 推廣多元應用與體驗",
+  "summary_zh": "屏東縣政府與無人機協會於12月19、20日在屏東遙控無人機飛行場舉辦「2026屏東無人機航空嘉年華」，主題「科技無界·飛行無限」。活動包括大型噴射機與二戰油機編隊秀、無人機足球、FPV穿越及定翼機體驗，並設定IIC級術科測驗場供專業訓練與考照。主辦單位說明無人機已從休閒延伸至農業植保、災害防救、環境巡查等領域，期望提升地方產業應用與人才培育。",
+  "source": "聯合新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "application",
+  "date": "2026-12-14",
+  "published": "2026-12-14T22:44+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b",
+  "also": [
+   {
+    "source": "自由時報電子報",
+    "url": "https://news.ltn.com.tw/news/Pingtung/breakingnews/5672539"
+   }
+  ]
  },
  "https://udn.com/news/story/7240/9955340": {
   "id": "344ddf9b6d5a",
@@ -530,22 +560,6 @@
   "published": "2026-12-24T00:00+08:00",
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
- },
- "https://news.ltn.com.tw/news/Pingtung/breakingnews/5672539": {
-  "id": "bced88f0ea1d",
-  "url": "https://news.ltn.com.tw/news/Pingtung/breakingnews/5672539",
-  "title_orig": "飛行秀來了！屏東無人機航空嘉年華 12/19、20登場",
-  "title_zh": "飛行秀來了！屏東無人機航空嘉年華12月19、20日登場",
-  "summary_zh": "屏東縣政府與屏東縣無人機協會合作，將於12月19日至20日在屏東縣遙控無人機飛行場舉辦「2026屏東無人機航空嘉年華」，透過飛行展演、科技體驗及產業應用展示，推廣無人機多元應用與低空經濟。現場規劃免費無人機足球、FPV穿越機及定翼無人機體驗，並新設多旋翼IIC級術科測驗場地，因應大型無人機操作訓練及考照需求。",
-  "source": "自由時報電子報",
-  "feed": "Bing News",
-  "lang": "zh",
-  "region": "台灣",
-  "category": "application",
-  "date": "2026-12-14",
-  "published": "2026-12-14T17:26+08:00",
-  "translated": false,
-  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
  "https://news.cts.com.tw/cna/international/202612/202612213114394.html": {
   "id": "d20cd5172f4a",
@@ -928,6 +942,22 @@
   "category": "application",
   "date": "2026-12-24",
   "published": "2026-12-24T14:38+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://www.suasnews.com/2026/12/ms-dhoni-backed-garuda-aerospace-bags-indian-coast-guard-contract-to-train-40-personnel-in-drone-operations": {
+  "id": "88acb8579c43",
+  "url": "https://www.suasnews.com/2026/12/ms-dhoni-backed-garuda-aerospace-bags-indian-coast-guard-contract-to-train-40-personnel-in-drone-operations",
+  "title_orig": "MS Dhoni-backed Garuda Aerospace Bags Indian Coast Guard Contract to Train 40 Personnel in Drone Operations",
+  "title_zh": "印度海岸防衛隊採購 Garuda Aerospace 無人機訓練服務，培訓 40 人員",
+  "summary_zh": "印度無人機製造商 Garuda Aerospace 獲得印度國防部下屬海岸防衛隊合約，培訓 40 名人員進行無人機操作。訓練分為四批，每批 10 人，首批學員來自科契、孟買、古吉拉特、維薩卡帕特南以及安達曼和尼科巴群島等沿海與戰略要地。課程從模擬器訓練進階至實機飛行與操作評估，涵蓋小型無人機起飛程式、實作飛行練習與遠端飛行員操作，旨在提升海岸防衛隊在海域安全與監視方面的無人機應用能力。Garuda Aerospace 創辦人兼執行長強調，建構專業人才與技術能力，有助於強化國家安全與自給自足。",
+  "source": "sUAS News",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "education",
+  "date": "2026-12-21",
+  "published": "2026-12-21T09:30+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
@@ -1345,7 +1375,13 @@
   "date": "2026-12-09",
   "published": "2026-12-09T15:23+08:00",
   "translated": true,
-  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "also": [
+   {
+    "source": "TechCrunch",
+    "url": "https://www.msn.com/en-us/technology/tech-companies/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/ar-AA2j2Ryb"
+   }
+  ]
  },
  "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new": {
   "id": "8353a06c7be4",
@@ -1715,6 +1751,22 @@
   "date": "2026-12-22",
   "published": "2026-12-22T00:00+08:00",
   "translated": false,
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://www.kivitv.com/nampa/meridian-police-report-4-close-calls-with-amazon-delivery-drones-to-faa": {
+  "id": "845b2082e1ca",
+  "url": "https://www.kivitv.com/nampa/meridian-police-report-4-close-calls-with-amazon-delivery-drones-to-faa",
+  "title_orig": "Meridian Police report 4 encounters with Amazon delivery drones to FAA",
+  "title_zh": "亞馬遜送貨無人機與警用無人機四度近碰，愛達荷州警方調整飛行程式",
+  "summary_zh": "愛達荷州梅里迪安警方向美國聯邦航空總署通報四起與亞馬遜送貨無人機的相遇事件，促使警方調整無人機飛行程式。其中兩起發生在警用無人機前往任務地點途中，另外兩起則在抵達任務地點後發生，警方需變更位置以騰出空域供亞馬遜無人機送貨。警方表示，這些相遇可能延遲將重要資訊傳達給地面警員。為因應，警方加強訓練，要求無人機飛行員飛行時利用機上攝影機掃描水平線，抵達後也需檢查是否有送貨無人機接近。亞馬遜則表示不認為這四起事件屬於近中空相撞，並稱會依規定向相關機構通報事件。",
+  "source": "KIVI-TV",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-21",
+  "published": "2026-12-21T16:53+08:00",
+  "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
  "https://circuitdigest.com/articles/suind-bumblebee-autonomous-agricultural-drone": {
@@ -3693,6 +3745,22 @@
   "published": "2026-12-25T16:41+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://www.msn.com/en-us/news/other/drone-video-shows-firefighters-rescue-woman-and-her-dog-from-fast-moving-flames-at-okc-apartment/ar-AA2jNJGy": {
+  "id": "ac01013e55c4",
+  "url": "https://www.msn.com/en-us/news/other/drone-video-shows-firefighters-rescue-woman-and-her-dog-from-fast-moving-flames-at-okc-apartment/ar-AA2jNJGy",
+  "title_orig": "Drone video shows firefighters rescue woman and her dog from fast-moving flames at OKC apartment",
+  "title_zh": "無人機影像顯示奧克拉荷馬市消防員救出被火災困住的女子與愛犬",
+  "summary_zh": "一段無人機拍攝的影片顯示，奧克拉荷馬市一棟公寓因香菸引發快速蔓延的火災，消防員利用無人機偵測火勢，成功救出被困的女子與她的狗，展現無人機在緊急救援中的即時偵查與支援功能。",
+  "source": "KOCO 5 News",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-17",
+  "published": "2026-12-17T22:10+08:00",
+  "translated": true,
+  "model": "groq::openai/gpt-oss-120b"
  },
  "https://www.hstoday.us/subject-matter-areas/unmanned-vehicles/europe-is-going-all-in-on-drones-what-does-this-mean-for-its-defense-and-security": {
   "id": "b62b6c5b2ad1",
