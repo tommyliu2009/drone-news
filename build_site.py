@@ -93,6 +93,8 @@ page = f'''<!doctype html>
 <meta property="og:url" content="{BASE}">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{SITE}｜全球無人機產業、應用、教育與商機新聞">
+<meta name="twitter:description" content="{e(desc)}">
 <meta name="theme-color" content="#0b2545">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/json" href="news.json" title="{SITE} 新聞資料">
