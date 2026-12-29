@@ -34,11 +34,15 @@ json.dump(db, open("news_db.json", "w", encoding="utf-8"), ensure_ascii=False, i
 PY
 
 python3 build_site.py
-if ! python3 check_site.py; then
+if ! python3 check_site.py > /tmp/drone-news-check-run.txt 2>&1; then
+  cat /tmp/drone-news-check-run.txt >&2
   echo "⛔ 合規自檢失敗，中止部署，還原本次變更" >&2
+  # 還原前先把違規字樣的檔案路徑與前後文存到公開 repo 之外，方便事後追查
+  python3 save_check_diagnostics.py /tmp/drone-news-check-run.txt || echo "WARN 無法保存合規失敗診斷" >&2
   git checkout -q -- . || true
   exit 1
 fi
+cat /tmp/drone-news-check-run.txt
 
 git add -A
 if git diff --cached --quiet; then

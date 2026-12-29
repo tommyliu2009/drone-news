@@ -3,13 +3,20 @@
 import json, os, re, sys, glob
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 errs = []
+AGY_RE = re.compile(r"(?<![A-Za-z])agy(?![A-Za-z])", re.I)
 BAN = ["仁禾管理顧問", "劉靜渡", "agy", "line.me", "pdf", "LINE 官方帳號", "renhe74123"]
 PUBLIC = [p for p in glob.glob("**/*", recursive=True) if os.path.isfile(p) and not p.startswith(".git/") and p.endswith((".html", ".json", ".txt", ".xml", ".svg", ".js"))]
 for p in PUBLIC:
     t = open(p, encoding="utf-8", errors="ignore").read()
     low = t.lower()
     for b in BAN:
-        if b.lower() in low:
+        if b == "agy":
+            # 只攔截獨立出現的 agy（內部工具名），前後可緊鄰中文、數字或符號；
+            # 夾在其他英文字中的字母組合（如人名 Magy、Magyar）不算違規。
+            n = len(AGY_RE.findall(t))
+            if n:
+                errs.append(f"{p}: 含違規字樣「{b}」x{n}")
+        elif b.lower() in low:
             errs.append(f"{p}: 含違規字樣「{b}」x{low.count(b.lower())}")
 idx = open("index.html", encoding="utf-8").read()
 if "G-7374EDFKBH" not in idx:
