@@ -287,6 +287,28 @@
   "translated": false,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://udn.com/news/story/7314/9971550": {
+  "id": "a5f8536e3cca",
+  "url": "https://udn.com/news/story/7314/9971550",
+  "title_orig": "元旦升旗融入國防元素 總統府秀自主研發成果",
+  "title_zh": "元旦升旗融入國防元素 總統府展出無人機無人艇自主研發成果",
+  "summary_zh": "總統府發布新聞稿說明民國 116 年元旦升旗典禮細節，典禮於 6 時 27 分舉行，活動融入國防元素，將國防產業 25 種工作聲響轉化為聲音故事。上午 9 時至下午 4 時開放參觀，重頭戲為「臺灣國防產業特展」，集結漢翔航空、龍德造船、中科院等 11 單位，於總統府 1 號門外側、北苑及南苑實物展示無人機、無人艇等先進裝備，展現國防自主研發實力。參觀民眾須經寶慶路、博愛路管制哨安檢入場。",
+  "source": "聯合新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T18:47+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b",
+  "also": [
+   {
+    "source": "知新聞",
+    "url": "https://www.knews.com.tw/news/CD97C2CB49E54D9F5DF29E2E8BDEB5E4"
+   }
+  ]
+ },
  "https://udn.com/news/story/7327/9963317": {
   "id": "88623c3a16db",
   "url": "https://udn.com/news/story/7327/9963317",
@@ -302,6 +324,32 @@
   "published": "2026-12-26T11:27+08:00",
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://udn.com/news/story/7252/9971642": {
+  "id": "7c3b8e71c775",
+  "url": "https://udn.com/news/story/7252/9971642",
+  "title_orig": "擷發科進軍CES 秀無人機肌肉",
+  "title_zh": "擷發科於CES 2027展示一站式AI無人機系統 解決供應鏈與資安需求",
+  "summary_zh": "擷發科（7796）於30日宣佈將以雙展位參加明年1月初舉行的CES 2027，首次推出針對歐美日市場的「一站式AI無人機系統解決方案」。該方案整合飛行平臺、機上AI運算、地面控制站與抗干擾加密通訊，全部採用100%非紅供應鏈零件，符合高資安與政府採購標準，並可即插即用、降低訓練與維運成本。公司同時將在CES期間展示在印度成功商轉的車載AI安全系統，欲進軍美國市場。",
+  "source": "聯合新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T09:34+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b",
+  "also": [
+   {
+    "source": "經濟日報",
+    "url": "https://money.udn.com/money/story/5612/9971412"
+   },
+   {
+    "source": "TechNice科技島",
+    "url": "https://www.technice.com.tw/technology/drone/334644"
+   }
+  ]
  },
  "https://udn.com/news/story/7327/9939984": {
   "id": "a2af7ac8f2fd",
@@ -354,6 +402,22 @@
   "category": "global",
   "date": "2026-12-07",
   "published": "2026-12-07T21:52+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://udn.com/news/story/125104/9971849": {
+  "id": "e5e00368aa97",
+  "url": "https://udn.com/news/story/125104/9971849",
+  "title_orig": "駁川普空襲理由 古巴總統：無人機從未對美國構成威脅",
+  "title_zh": "古巴總統回應川普空襲指控稱無人機從未對美國構成威脅",
+  "summary_zh": "古巴總統狄亞士‑卡奈於本月接受廣播專訪，駁斥美國總統川普以「可能威脅美國」為由空襲哈瓦那港的說法，指出照片中的無人機多為商用機型，重量、尺寸與航程皆不足以構成威脅，且被攻擊的設施多為家電組裝廠。卡奈批評美國藉此進行地緣政治操弄，強調古巴不會屈服於帝國主義。",
+  "source": "聯合新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T08:40+08:00",
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
  },
@@ -420,6 +484,22 @@
   "published": "2026-12-14T10:02+08:00",
   "translated": false,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://money.udn.com/money/story/5710/9971694": {
+  "id": "089e2e5242a6",
+  "url": "https://money.udn.com/money/story/5710/9971694",
+  "title_orig": "中碳傳喜訊 奪石墨轉單",
+  "title_zh": "中碳奪石墨轉單切入低空經濟供應鏈 負極材料出貨拚倍增",
+  "summary_zh": "中國大陸石墨出口管制效應發酵，中碳（1723）搶下半導體高階石墨材料轉單，明年可望成為長期供應商。受惠於AI、太空及低空經濟需求，中碳負極材料出貨明年挑戰倍增至1,800至2,000公噸。中碳等方性石墨塊材已獲矽基半導體客戶轉單，擴建產能明年初完工。旗下高功率負極材料匯入伺服器備援電池，並開發800V高壓電芯材料；客戶透露SpaceX星艦搭載鋰電池採用中碳負極，eVTOL及衛星載具需求增溫。中碳今年前11月稅前盈餘10.13億元，年增56%，正從傳統煤化學轉型為高附加價值科技材料供應商。",
+  "source": "經濟日報",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T00:00+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://money.udn.com/money/story/5640/9954013": {
   "id": "633c12fdb411",
@@ -525,7 +605,17 @@
   "date": "2026-12-29",
   "published": "2026-12-29T16:38+08:00",
   "translated": false,
-  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+  "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "also": [
+   {
+    "source": "工商時報",
+    "url": "https://www.ctee.com.tw/news/20261230700959-430201"
+   },
+   {
+    "source": "Yahoo奇摩新聞",
+    "url": "https://tw.news.yahoo.com/%E5%A4%A7%E5%90%8C%E9%9B%86%E5%9C%98ai%E5%B8%83%E5%B1%80%E5%86%8D%E4%B8%8B-%E5%9F%8E-%E6%97%97%E4%B8%8B%E7%B2%BE%E8%8B%B1%E9%9B%BB%E8%85%A6%E6%89%93%E9%80%A0%E5%9C%B0%E7%AB%AFai-%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%87%89%E7%94%A8-020900346.html"
+   }
+  ]
  },
  "https://money.udn.com/money/story/7307/9968322": {
   "id": "5e2b9d039a8e",
@@ -750,6 +840,22 @@
   "published": "2026-12-24T00:00+08:00",
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://news.pts.org.tw/article/842228": {
+  "id": "42c8496bbbc0",
+  "url": "https://news.pts.org.tw/article/842228",
+  "title_orig": "中華郵政宣布無人機送郵件 明年1月嘉義、南投試辦",
+  "title_zh": "中華郵政宣佈無人機送郵件 明年1月嘉義、南投試辦",
+  "summary_zh": "中華郵政宣佈明年1月中旬起在嘉義、南投試辦無人機送郵件，分兩階段採購30架無人機，優先服務偏鄉山區。首階段投入10架、3條航線，預估將山區配送時間從100分鐘縮短至30分鐘，單次限重5公斤採定點配送。郵政規劃培訓40名飛手，未來擴充至臺中、臺南、屏東、花蓮、宜蘭等地。學者提醒山區地形複雜，續航力與通訊訊號受阻是挑戰，民眾則擔憂載重空間不足，難以取代流籠運輸。郵政表示試辦期間將多次試飛確保安全。",
+  "source": "公視新聞網 PNN",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "application",
+  "date": "2026-12-29",
+  "published": "2026-12-29T20:21+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://news.pts.org.tw/article/842205": {
   "id": "83837de0150a",
@@ -1117,6 +1223,38 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://dronelife.com/2026/12/30/drone-industry-predictions-2027": {
+  "id": "944505231f7f",
+  "url": "https://dronelife.com/2026/12/30/drone-industry-predictions-2027",
+  "title_orig": "Drone Industry Predictions for 2027: What Industry Leaders Are Watching",
+  "title_zh": "無人機產業 2027 年展望：專家看好專用智慧機種與艦隊管理",
+  "summary_zh": "DRONELIFE 訪問十一位產業領袖，預測 2027 年關鍵趨勢。Skyfish 執行長 Pilskalns 指出，AI 將推動「長航程、專用、具備機上智慧」無人機發展，針對電力巡檢、精密攝影測量等場景整合自主飛行、機器視覺與邊緣運算。另一共識是從「飛單架次」轉向「艦隊管理」，強調自主作業、可靠度與營運效率。專家普遍認為，下階段成長不在新技術推出，而在既有技術的落地應用與製造能量擴充。",
+  "source": "DroneLife",
+  "feed": "DroneLife",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T23:02+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://dronelife.com/2026/12/30/advanced-air-mobility-infrastructure-challenges": {
+  "id": "f2e82601e295",
+  "url": "https://dronelife.com/2026/12/30/advanced-air-mobility-infrastructure-challenges",
+  "title_orig": "Advanced Air Mobility’s Biggest Challenge May Be on the Ground",
+  "title_zh": "先進空中交通最大挑戰在地面：五大基建關鍵",
+  "summary_zh": "前聯邦交通主管 Carnaroli 與 Ley 撰文指出，先進空中交通（AAM）成敗取決於地面基建。五大關鍵包含：起降場址選址與建設、高功率充電與電網升級、低空交通管理與通訊導航系統、數位基建與資料交換標準、以及資金來源與商業模式。作者強調，即使 eVTOL 機體透過認證，缺乏地面支撐仍無法大規模商業化，呼籲業界與政府同步規劃基建投資。",
+  "source": "DroneLife",
+  "feed": "DroneLife",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T22:43+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://dronelife.com/2026/12/28/drone-industry-2026-biggest-surprises": {
   "id": "3780cd9dcb22",
   "url": "https://dronelife.com/2026/12/28/drone-industry-2026-biggest-surprises",
@@ -1132,6 +1270,22 @@
   "published": "2026-12-28T16:01+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://dronelife.com/2026/12/30/cuba-drone-program-us-security-threat": {
+  "id": "bc2a78e17faf",
+  "url": "https://dronelife.com/2026/12/30/cuba-drone-program-us-security-threat",
+  "title_orig": "Cuba’s Drone Program: What We Know About the Threat Cited by the US",
+  "title_zh": "美軍空襲古巴無人機設施 白宮指其發展攻擊性無人機威脅國安",
+  "summary_zh": "美軍12月28日空襲古巴設施，白宮指稱古巴發展攻擊性無人機與飛彈計畫，構成對美軍事設施、能源設施及商業航運的威脅，並憂心技術外流。古巴總統迪亞斯-卡內爾否認具備攻擊性無人機能力。事件凸顯無人機技術普及後，評估各國無人系統能力與風險的複雜性。",
+  "source": "Dronelife",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T15:32+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://dronelife.com/2026/12/23/fcc-agricultural-drone-ban-xag": {
   "id": "d76e4c7c9395",
@@ -1154,6 +1308,22 @@
     "url": "https://www.theepochtimes.com/china/fcc-orders-halt-to-us-sales-of-rebranded-dji-drones-xag-equipment-6141459"
    }
   ]
+ },
+ "https://dronelife.com/2026/12/30/2027-drone-industry-predictions-skyfireai": {
+  "id": "ea4deb32df37",
+  "url": "https://dronelife.com/2026/12/30/2027-drone-industry-predictions-skyfireai",
+  "title_orig": "SkyfireAI’s Annual Drone Industry Predictions: What’s Ahead for 2027?",
+  "title_zh": "SkyfireAI 年度預測：2027 年無人機產業將邁向何方？",
+  "summary_zh": "DRONELIFE 連續第四年發布 SkyfireAI 創辦人 Matt Sloane 年度產業預測。回顧過往三年預測準確度極高，今年著重於無人機如何從微弱訊號轉化為主流趨勢，涵蓋供應鏈物流、戰場驗證 FPV 技術轉民用、初創估值突破十億美元等關鍵發展，預示 2027 年將是產業全面滲透各領域的關鍵轉折點。",
+  "source": "Dronelife",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T20:00+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://dronelife.com/2026/12/22/solar-powered-drones-flight-endurance": {
   "id": "ccb73bccf4d3",
@@ -1377,6 +1547,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://www.suasnews.com/2026/12/openplacerules-launches-open-registry-for-local-drone-flight-rules": {
+  "id": "db41344c2c99",
+  "url": "https://www.suasnews.com/2026/12/openplacerules-launches-open-registry-for-local-drone-flight-rules",
+  "title_orig": "OpenPlaceRules Launches Open Registry for Local Drone Flight Rules",
+  "title_zh": "OpenPlaceRules上線開放註冊庫 整合各地無人機飛行地面規定",
+  "summary_zh": "OpenPlaceRules推出免費開放的註冊資料庫，彙整公園、體育場、大學校園等地面場所發布的無人機飛行規定，目前收錄49個轄區超過1,200筆資料，其中416處禁飛、162處限飛。每筆資料標註具體地點、規定內容並連結原始來源，涵蓋無人機、相機、智慧眼鏡與機器人等裝置。資料每週自動檢查更新，供飛行規劃工具開發者使用，但不取代官方空域資訊、NOTAM或飛行授權，亦非法律建議。團隊呼籲無人機社群協助回報過期或遺漏資訊。",
+  "source": "sUAS News",
+  "feed": "sUAS News",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T21:10+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://www.suasnews.com/2026/12/ideaforge-crosses-1-million-customer-flights-outlines-2027-autonomous-uav-strategy": {
   "id": "ac89cfc11633",
   "url": "https://www.suasnews.com/2026/12/ideaforge-crosses-1-million-customer-flights-outlines-2027-autonomous-uav-strategy",
@@ -1457,6 +1643,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://www.suasnews.com/2026/12/amazon-patents-delivery-drone-failover-system-while-rivals-already-fly-nine-core-cubepilot-setups": {
+  "id": "bb1a89534ef8",
+  "url": "https://www.suasnews.com/2026/12/amazon-patents-delivery-drone-failover-system-while-rivals-already-fly-nine-core-cubepilot-setups",
+  "title_orig": "Amazon Patents Delivery Drone Failover System While Rivals Already Fly Nine-Core CubePilot Setups",
+  "title_zh": "亞馬遜取得配送無人機故障切換專利 競爭對手早已採用九核飛控",
+  "summary_zh": "亞馬遜 Prime Air 近期獲美國專利 US 12,844,308 B1，涵蓋三通道備援飛控架構：主控、監控與恢復通道各自獨立供電感測，主控失效時由簡化版恢復通道接管著陸。專利 2025 年申請、2026 年底核准，但業界指出此類三重備援設計早有先例，CubePilot 等競爭對手實機已執行九核飛控系統多年。亞馬遜強調簡化備援職責可提高可靠度，但專利範圍與創新度在業內引發質疑。",
+  "source": "sUAS News",
+  "feed": "sUAS News",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-30",
+  "published": "2026-12-30T22:19+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://www.suasnews.com/2026/12/lithuanias-first-shahed-type-drone-takes-off-from-a-car-roof-with-rocket-launch-tests-due-in-january": {
   "id": "26cfa13fcac6",
   "url": "https://www.suasnews.com/2026/12/lithuanias-first-shahed-type-drone-takes-off-from-a-car-roof-with-rocket-launch-tests-due-in-january",
@@ -1488,6 +1690,22 @@
   "published": "2026-12-29T21:26+08:00",
   "translated": true,
   "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://www.suasnews.com/2026/12/2026-the-year-everyone-became-a-drone-expert-apparently-owning-a-drone-was-optional": {
+  "id": "88089dd99413",
+  "url": "https://www.suasnews.com/2026/12/2026-the-year-everyone-became-a-drone-expert-apparently-owning-a-drone-was-optional",
+  "title_orig": "2026 – The Year Everyone Became a Drone Expert (Apparently, owning a drone was optional)",
+  "title_zh": "2026 年人人自稱無人機專家 擁有無人機反成選配",
+  "summary_zh": "資深業者觀察 2026 年歐洲頻傳不明飛行物目擊，政客、媒體與社群網紅紛紛化身「無人機專家」評論威脅，卻缺乏實際鑑別能力。作者指出夜間遠距離肉眼辨識極其困難，恐慌氛圍導致政策討論脫離技術現況，呼籲加強大眾教育與專業鑑別機制，避免誤判升級為國家安全危機。",
+  "source": "sUAS News",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T20:11+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://www.suasnews.com/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland": {
   "id": "e134f1cfdff7",
@@ -1584,6 +1802,70 @@
   "published": "2026-12-27T13:42+08:00",
   "translated": true,
   "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://dronexl.co/2026/12/30/dubai-grounds-hobby-drones-new-year-abu-dhabi-7000-drone-show": {
+  "id": "16b1f1d6093d",
+  "url": "https://dronexl.co/2026/12/30/dubai-grounds-hobby-drones-new-year-abu-dhabi-7000-drone-show",
+  "title_orig": "Dubai Grounds Hobby Drones for New Year as Abu Dhabi Flies 7,000",
+  "title_zh": "杜拜跨年禁飛休閒無人機 阿布達比將升空7000架表演",
+  "summary_zh": "杜拜民航局宣佈，為確保跨年慶祝活動公共安全，自2026年12月31日至2027年1月2日暫停全酋長國休閒無人機飛行，為期三天。鄰國阿布達比則相反，謝赫扎耶德節慶將在除夕夜升空7000架無人機表演，創下去年6500架的新高；拉斯海馬也將在馬爾揚海灘升空4000架。杜拜禁令僅針對業餘飛手，商業持照運營商是否受影響及罰則細節未說明。杜拜曾在2025年1月稱休閒飛行「仍在審查中」，2026年3月更因軍用無人機襲擊導致杜拜國際機場關閉。阿布達比除夕夜還將嘗試挑戰7項金氏世界紀錄，配合70分鐘煙火秀；拉斯海馬則沿5公里海灘進行15分鐘三幕式表演。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-31",
+  "published": "2026-12-31T02:20+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://dronexl.co/2026/12/30/police-drones-stolen-cars-cincinnati-laredo-anne-arundel-hidden-loot": {
+  "id": "b0c1ee9c377c",
+  "url": "https://dronexl.co/2026/12/30/police-drones-stolen-cars-cincinnati-laredo-anne-arundel-hidden-loot",
+  "title_orig": "Police Drones Tracked Two Stolen Cars and Found Loot Thieves Hid",
+  "title_zh": "美三州警用無人機協助破獲三竊車案 熱成像尋獲贓物",
+  "summary_zh": "2026年12月29日，美國俄亥俄州辛辛那提、德州拉雷多、馬裡蘭州安妮阿倫德爾郡警方無人機協助破獲三起竊車案。辛辛那提警方無人機追蹤被竊SUV闖紅燈至駕駛棄車逃跑，最終在住宅區逮捕嫌犯。拉雷多警方無人機追蹤持刀搶車案嫌犯駕駛卡車至35號州際公路檢查站被攔截。安妮阿倫德爾郡警方無人機於12月11日凌晨2:30以熱成像在後院叢林發現三名藏匿嫌犯並逮捕，隨後偵測到嫌犯棄置贓物的熱源，引導警員尋回五年級生書包、工具、大學生錢包及身分證等贓物。該郡自2025年11月起啟動無人機首批抵達計畫。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-31",
+  "published": "2026-12-31T02:00+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://dronexl.co/2026/12/30/army-m-shorad-increment-4-drone-killer-light-infantry": {
+  "id": "fa153b03bc31",
+  "url": "https://dronexl.co/2026/12/30/army-m-shorad-increment-4-drone-killer-light-infantry",
+  "title_orig": "Army Admits Light Troops Lack a Drone Killer, Asks Industry for One",
+  "title_zh": "美軍承認輕裝部隊缺反無人機裝備 徵求可機動部署的M-SHORAD增量4系統",
+  "summary_zh": "美國陸軍發布招標，尋求為輕裝步兵部隊開發可機動部署的短程防空系統M-SHORAD增量4。招標檔案承認，輕裝部隊目前缺乏專屬的機動防空能力，面對現代空中威脅生存能力存有重大缺口。系統需設計為單一託盤模組，可搭載於步兵分隊車輛等輕型平臺，並能透過C-130運輸機空投或直升機吊掛部署。託盤需整合感測器、動能與非動能武器（含電子戰），並連線陸軍防空指揮網路IBCS-M。陸軍要求提供技術資料讓士兵能在前線自行維修，並保留設計資料權以避免單一供應商鎖定。提案截止日期為2月5日，陸軍計畫透過其他交易授權（OTA）支付原型機費用。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-31",
+  "published": "2026-12-31T00:20+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://dronexl.co/2026/12/30/florida-hb-83-aerial-highway-network-air-taxi": {
+  "id": "0e7685eff434",
+  "url": "https://dronexl.co/2026/12/30/florida-hb-83-aerial-highway-network-air-taxi",
+  "title_orig": "Florida Bill Would Map Air Taxi Corridors Along Its Highways",
+  "title_zh": "佛州提案規劃沿高速公路建構空中計程車低空走廊",
+  "summary_zh": "佛州眾議員Kim Kendall於12月28日提出眾議院法案83號（HB 83），要求佛州交通部規劃全州性的低空飛行走廊網路，沿現有高速公路連結城市、機場、觀光景點與緊急設施，預計2027年7月1日生效。法案授權交通部分階段建設，利用既有機場、直升機場與垂直起降機場，並擴充Polk郡SunTrax測試場作為無人機研發製造基地。但法案未設期限、未編列預算，亦不賦予州政府管制空域權力，仍由聯邦航空總署（FAA）掌握飛航管制權。交通部先前已發布「佛州空中高速公路網路」商業計畫，首階段沿州際公路4號等路線佈局。Joby與Archer兩大空中計程車廠商已將首載乘客時間推遲至2027年。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T21:20+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://dronexl.co/2026/12/29/apple-valley-minnesota-police-drones-policy-2027": {
   "id": "9335ed78684d",
@@ -1853,6 +2135,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://dronexl.co/2026/12/30/honolulu-police-drones-new-years-eve-fireworks-2026": {
+  "id": "ec385b5d69a5",
+  "url": "https://dronexl.co/2026/12/30/honolulu-police-drones-new-years-eve-fireworks-2026",
+  "title_orig": "Honolulu Police Bring Drones to a Night That Drew 592 Calls Last Year",
+  "title_zh": "檀香山警方跨年夜部署無人機取締違法煙火 去年同期接獲592通報案",
+  "summary_zh": "檀香山警方宣佈跨年夜將部署無人機巡邏歐胡島，配合約70名額外警力及州執法部門50餘架無人機，打擊非法煙火。去年跨年夜晚6點至隔日早6點，警方接獲592起煙火通報，較前年395起大增，雖當晚已投入十餘架州政府無人機，最終僅開出29張罰單並逮捕2人。警方表示無人機將提供即時影像支援地面勤務，州法律禁止空中煙火，歐胡島僅準許持證燃放鞭炮。州調查局曾利用無人機影像鎖定9處舉辦煙火派對的房產，後續發出警告信。美國公民自由聯盟（ACLU）夏威夷分會呼籲立法規範警方無人機使用。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-30",
+  "published": "2026-12-30T23:40+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://dronexl.co/2026/12/29/rose-parade-rose-bowl-drone-ban-december-30-pasadena": {
   "id": "3e2bf8b0a1dd",
   "url": "https://dronexl.co/2026/12/29/rose-parade-rose-bowl-drone-ban-december-30-pasadena",
@@ -1869,6 +2167,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://dronexl.co/2026/12/30/fcc-prison-phone-jamming-rule-drones-part-15": {
+  "id": "2be40313704b",
+  "url": "https://dronexl.co/2026/12/30/fcc-prison-phone-jamming-rule-drones-part-15",
+  "title_orig": "FCC Clears Prison Phone Jamming, but Not for Most Drones",
+  "title_zh": "FCC 核准監獄干擾手機訊號 但多數無人機頻段不在許可範圍",
+  "summary_zh": "美國聯邦通訊委員會（FCC）於 12 月 29 日發布最終規則，允許州與地方監獄申請許可，在特定「干擾管制區」內阻斷違禁手機訊號，生效日訂為 2027 年 3 月 1 日，但授權細則尚無啟用日期。規則明確排除依第 15 條運作的非授權頻段裝置，包含 Wi-Fi 及大多數消費級無人機控制鏈路，因此監獄無法直接以此規則干擾無人機。FCC 指出，反無人機行動應依 2025 年 12 月簽署的《SAFER SKIES Act》，由受訓合格的執法與矯正人員執行。臨時反無人機授權於 12 月 29 日到期，FCC 隔天補發命令再延長 180 天至 2026 年 6 月底。目前全美僅 61 名人員完成 FBI 反無人機認證，遠低於需求。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T23:20+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://dronexl.co/2026/12/29/skydio-army-order-tajikistan-section-333": {
   "id": "1e683b865154",
   "url": "https://dronexl.co/2026/12/29/skydio-army-order-tajikistan-section-333",
@@ -1884,6 +2198,22 @@
   "published": "2026-12-29T23:30+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://dronexl.co/2026/12/30/lapd-skydio-drone-docks-retail-theft-grant-axon": {
+  "id": "f07b4b4b881f",
+  "url": "https://dronexl.co/2026/12/30/lapd-skydio-drone-docks-retail-theft-grant-axon",
+  "title_orig": "LAPD Buys 10 Drone Docks With $1.66M in Retail Theft Grant Money",
+  "title_zh": "洛杉磯警局以打擊零售竊盜補助金購入10座Skydio無人機機巢",
+  "summary_zh": "洛杉磯警局（LAPD）動用加州打擊有組織零售竊盜補助金166萬美元，向Axon採購10座Skydio X10無人機機巢與相關服務。每座機巢6.25萬美元，三年服務方案58.1萬美元，另含部署、資料方案與巡邏套件等費用。市長辦公室紀錄顯示款項於12月22日支付。LAPD原申請書僅列車牌辨識儀、監視拖車等裝置，未提無人機；警方2月才對外說明將撥款發展無人機計畫。全案規劃24座機巢分佈12處地點，含商場屋頂等7處非警局設施，零售竊盜補助金與警方基金會捐款共同支應。監督人士建議警方公開預算修正細節，並評估長期營運成本。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-30",
+  "published": "2026-12-30T21:00+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://dronexl.co/2026/12/29/san-diego-police-drone-trucks-brinc-homeland-security-grant": {
   "id": "f4cad95d605b",
@@ -1933,6 +2263,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://dronexl.co/2026/12/30/russia-280-jet-shaheds-ukraine-new-year-truce": {
+  "id": "a667d5e4a463",
+  "url": "https://dronexl.co/2026/12/30/russia-280-jet-shaheds-ukraine-new-year-truce",
+  "title_orig": "Russia Sent 280 Jet Shaheds at Ukraine Hours Before the New Year Truce",
+  "title_zh": "俄羅斯跨年停火前夕襲烏 發射280架噴射動力「見證者」無人機",
+  "summary_zh": "烏克蘭空軍指出，俄羅斯於2026年12月29日晚間6時至30日上午，向烏克蘭發射350架長程攻擊無人機，其中280架為噴射動力「見證者」型，佔比八成；同波次另含15枚彈道飛彈、40枚巡弋飛彈。烏防空系統擊落或干擾310架無人機（攔截率約89%）、38枚巡弋飛彈，但僅攔截2枚彈道飛彈。襲擊導致基輔、敖德薩、第聶伯羅彼得羅夫斯克州停電，基輔四區斷水，克里維裡赫全市大停電導致223名礦工被困井下，三座核電廠被迫降低輸出。烏總統澤倫斯基譴責普丁「以破壞為樂」。烏克蘭「愛國者」攔截彈庫存幾近耗盡，成防禦短板。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-31",
+  "published": "2026-12-31T01:20+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://dronexl.co/2026/12/28/quantum-systems-florian-seibel-chairman-sven-kruck-sole-ceo": {
   "id": "c2e8585bc76e",
   "url": "https://dronexl.co/2026/12/28/quantum-systems-florian-seibel-chairman-sven-kruck-sole-ceo",
@@ -1948,6 +2294,22 @@
   "published": "2026-12-29T01:30+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://dronexl.co/2026/12/30/parker-colorado-drone-delivery-open-house-january-7": {
+  "id": "1773c1885c23",
+  "url": "https://dronexl.co/2026/12/30/parker-colorado-drone-delivery-open-house-january-7",
+  "title_orig": "Parker Wants Residents' Input Before Its Drone Hub Freeze Ends",
+  "title_zh": "美國科羅拉多州帕克鎮舉辦開放日 徵詢居民意見制定無人機配送樞紐法規",
+  "summary_zh": "美國科羅拉多州帕克鎮將於1月7日舉行開放日活動，並開放線上問卷至1月21日，蒐集居民與業者意見，以便在為期九個月的新增無人機配送樞紐凍結令期滿前（約4月20日）完成首部自治條例。鎮方可管轄樞紐地點、佈局、許可及隱私等地面設施標準，但飛行路線、噪音與營運時間屬聯邦航空總署（FAA）管轄。鄰鎮諾斯格倫已透過條例，規定樞紐距住宅200英尺、地面噪音上限65分貝、營運時間上午7點至晚上10點。據報導，Wing及沃爾瑪規劃2027年進入丹佛都會區市場，帕克鎮正積極因應。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-30",
+  "published": "2026-12-30T20:00+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://dronexl.co/2026/12/29/dji-guaranteed-software-updates-december-31-2026": {
   "id": "e9658304a15a",
@@ -1981,6 +2343,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://dronexl.co/2026/12/30/pentagon-dtra-x-ray-drones-inspect-nuclear-bombs-sbir": {
+  "id": "d652482f1ca9",
+  "url": "https://dronexl.co/2026/12/30/pentagon-dtra-x-ray-drones-inspect-nuclear-bombs-sbir",
+  "title_orig": "Pentagon Wants X-Ray Drones to Look Inside Suspected Nuclear Bombs",
+  "title_zh": "美五角大廈徵求X光無人機 遠距透視疑似核生化武器內部結構",
+  "summary_zh": "美國國防威脅減少局（DTRA）發布小企業創新研究（SBIR）議題，尋求開發雙無人機協同的「雙靜態」X光成像系統。系統由一架攜帶X光發射源、另一架攜帶接收器的無人機組成，需在約5公里立離距離外，對疑似核、生、化武器進行透視成像，清晰呈現內部線路、開關與引信延遲裝置。議題建議採用同軸無人機可著陸或棲息於目標附近，以消除飛行震動對成像影響。第一階段撥款上限25萬美元、為期7個月，僅支付設計與電腦模擬費用，原型機開發留待第二階段。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-31",
+  "published": "2026-12-31T00:00+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://dronexl.co/2026/12/26/leipzig-police-drone-flights-commercial-pilots": {
   "id": "50768409784a",
   "url": "https://dronexl.co/2026/12/26/leipzig-police-drone-flights-commercial-pilots",
@@ -1997,6 +2375,38 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://dronexl.co/2026/12/30/flying-lion-dronebooth-patent-dji-dock-skydio-dock-off-grid": {
+  "id": "bae938a1ecbe",
+  "url": "https://dronexl.co/2026/12/30/flying-lion-dronebooth-patent-dji-dock-skydio-dock-off-grid",
+  "title_orig": "DroneBooth Patent Puts DJI and Skydio Docks Where There’s No Power",
+  "title_zh": "Flying Lion取得專利 DroneBooth讓DJI、Skydio機場脫離電網運作",
+  "summary_zh": "加州紅ondo海灘無人機服務商Flying Lion獲得美國專利（US 12,815,359），其「DroneBooth」機艙結合電池、燃油發電機與加密衛星/蜂巢/無線通訊，可在無市電、無網路環境下讓DJI Dock 2/3、Skydio X10機場、Hextronics通用機場全天候運作。機艙大小約一車位（102x122x203公分），控制器在電量低於門檻自動啟動發電機切換負載。公司採月租/年租模式，含運送、設定、維護、FAA豁免申請及遠端飛手服務，鎖定活動安保、關鍵設施巡檢、災害應變市場，宣稱已執行超過5萬架次首批抵達飛行。專利設計不繫結單一品牌機場，增加採購彈性。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-31",
+  "published": "2026-12-31T00:40+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://dronexl.co/2026/12/30/trump-israeli-intelligence-iran-drones-cuba-mar-a-lago-reuters": {
+  "id": "46c860687f1f",
+  "url": "https://dronexl.co/2026/12/30/trump-israeli-intelligence-iran-drones-cuba-mar-a-lago-reuters",
+  "title_orig": "Trump Heard Iran Sent Drones to Cuba. US Intel Hasn’t Backed It Up",
+  "title_zh": "川普獲悉伊朗運送無人機至古巴 美情報機構未證實",
+  "summary_zh": "路透社報導，2025年夏季川普在橢圓形辦公室會議中獲以色列情報通報，指伊朗已將可攻擊美國的無人機運抵古巴，海湖莊園曾被列為可能目標。但美國情報機構未證實此情報，國務院2026年7月報告僅稱「情報顯示古巴從伊朗獲得攻擊無人機」未點名來源。專家質疑古巴無人機技術原始，照片中機型也不似伊朗「見證者-136」，航程恐無法載彈飛抵佛州。白宮轟炸哈瓦那疑似無人機工廠後，證據仍未公開，外界呼籲公佈殘骸序號以釐清真偽。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-30",
+  "published": "2026-12-30T22:40+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://dronexl.co/2026/12/28/denmark-charges-man-three-dji-drones-alleged-terror-plot": {
   "id": "f056f4ed4e88",
   "url": "https://dronexl.co/2026/12/28/denmark-charges-man-three-dji-drones-alleged-terror-plot",
@@ -2012,6 +2422,22 @@
   "published": "2026-12-29T00:10+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://dronexl.co/2026/12/30/bowl-games-december-31-drone-ban-sun-bowl-el-paso": {
+  "id": "0cdc9361acba",
+  "url": "https://dronexl.co/2026/12/30/bowl-games-december-31-drone-ban-sun-bowl-el-paso",
+  "title_orig": "FAA Drone Bans Cover Four Bowl Games Thursday, From Tampa to Vegas",
+  "title_zh": "FAA 禁飛令覆蓋四場大學碗賽 從坦帕延伸至拉斯維加斯",
+  "summary_zh": "美國聯邦航空總署 (FAA) 針對 12 月 31 日四場 NCAA 第一級碗賽發布無人機禁飛令，範圍為體育場半徑 3 海里 (5.6 公里)、高度 3,000 英尺，自開賽前 1 小時至結束後 1 小時生效。涵蓋坦帕 ReliaQuest Bowl、艾爾帕索 Sun Bowl、拉斯維加斯 Las Vegas Bowl 及休士頓 Texas Bowl。艾爾帕索當地俱樂部提醒聖誕節新手機主，禁區包含大學校園、高中及住宅區，違者最高可罰 10 萬美元並面臨刑責。玫瑰碗另於 12 月 30、31 日增設禁飛。DJI 2025 年起移除美區強制地理圍籬，僅顯示警告。DroneXL 呼籲各主辦城市主動公佈禁飛地圖與時間，避免民眾誤闖。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "education",
+  "date": "2026-12-30",
+  "published": "2026-12-30T21:40+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://dronexl.co/2026/12/29/aerovironment-unnamed-315-million-buyer-air-force-seminole": {
   "id": "f3c073549df4",
@@ -2060,6 +2486,22 @@
   "published": "2026-12-28T01:33+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://dronexl.co/2026/12/30/aurora-walmart-drone-hub-permits-petition-mile-high-skies": {
+  "id": "d73e570021d7",
+  "url": "https://dronexl.co/2026/12/30/aurora-walmart-drone-hub-permits-petition-mile-high-skies",
+  "title_orig": "Aurora Walmart Drone Hubs Get Permits, and a Petition to Pull Them",
+  "title_zh": "美國科羅拉多州極光市核發沃爾瑪無人機配送樞紐許可 居民團體請願要求撤銷",
+  "summary_zh": "美國科羅拉多州極光市（Aurora）近日核發兩間沃爾瑪門市臨時使用許可，允許在2027年1月起設立無人機配送樞紐，許可效期一年。兩處地點分別位於Hampden大道與Aurora Parkway，各設有三座充電停機坪、儲藏棚與發電裝置。然而極光市目前尚無專屬無人機配送法規，規劃部門預計2027年才檢討土地使用規定。居民團體「Mile High Skies」發起請願，要求市政府在1月13日前撤銷許可並實施暫停令，另組政策委員會；鄰近城市Parker、Castle Rock與Northglenn已先行叫停或訂定噪音、營業時間等管制標準。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-31",
+  "published": "2026-12-31T04:40+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://dronexl.co/2026/12/29/idf-robotics-branch-one-million-drones-2028": {
   "id": "0a23ec308403",
@@ -2130,6 +2572,22 @@
   "published": "2026-12-29T00:50+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://dronexl.co/2026/12/30/openai-codex-lantern-65-indoor-drone-design": {
+  "id": "75fc08649acb",
+  "url": "https://dronexl.co/2026/12/30/openai-codex-lantern-65-indoor-drone-design",
+  "title_orig": "OpenAI Codex Helps Design a 65 mm Drone and Its Flight Controller",
+  "title_zh": "OpenAI Codex 協助設計 65 毫米微型無人機與飛控板",
+  "summary_zh": "OpenAI 發布影片展示其 Codex 軟體從零設計名為 Lantern 65 的室內微型四軸無人機，含客製化飛控板（五片約 341 美元）。Codex 在 CAD 階段偵測到機身與電路板干涉 8 處，透過修圓板角、縮減輪廓使間隙達 1.6 毫米；KiCad 檢查發現馬達 4 訊號線距板緣 0.232 毫米不足規範，調整至 0.753 毫米透過驗證。模擬飛行於 Nvidia Isaac Sim 完成四環飛行、滾轉與著陸，擾動恢復 0.926 秒，但官方強調模擬不代表實機飛安。開發者指出試裝檢查比模擬飛行更具實務價值，期待實機組裝與懸測影片。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T18:02+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://dronexl.co/2026/12/29/amazon-prime-air-tallahassee-drone-delivery-launch": {
   "id": "b2d53c4b950b",
@@ -2243,6 +2701,38 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://dronexl.co/2026/12/30/dji-mavic-4-pro-everest-highest-drone-flight-claim-mavic-3": {
+  "id": "b00a0877d0c1",
+  "url": "https://dronexl.co/2026/12/30/dji-mavic-4-pro-everest-highest-drone-flight-claim-mavic-3",
+  "title_orig": "Mavic 4 Pro’s Everest ‘Record’ Was Beaten by a Mavic 3 in 2022",
+  "title_zh": "Mavic 4 Pro 挑戰珠峰高度紀錄 實為 Mavic 3 於 2022 年率先達成",
+  "summary_zh": "攝影師 Leo Hoorn 宣稱駕駛 DJI Mavic 4 Pro 飛至珠峰上空 9,000 公尺創非官方紀錄，但 DJI 2022 年影片顯示 Mavic 3 已從峰頂起飛達 9,233 公尺。Hoorn 承認高度為估算值，且兩次飛行均非金氏世界紀錄認證。DJI 為拍攝解除高度限制並更換高海拔螺旋槳，電池常剩 0% 返航，團隊攜發電機至 6,400 公尺充電。DroneXL 指出紀錄說法源自影片標題被媒體轉傳，實際更應肯定團隊三度遠徵零損機的操作能力，並提醒一般使用者勿嘗試。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-30",
+  "published": "2026-12-30T22:20+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://dronexl.co/2026/12/30/matternet-10-k-going-concern-cash-one-year-fiscal-2026": {
+  "id": "be603e66b1c8",
+  "url": "https://dronexl.co/2026/12/30/matternet-10-k-going-concern-cash-one-year-fiscal-2026",
+  "title_orig": "Matternet's First Annual Report Says Its Cash Runs Out Within a Year",
+  "title_zh": "Matternet首份年報揭露現金將在一年內耗盡 營收不足40萬美元虧損擴大",
+  "summary_zh": "美國無人機配送公司Matternet於12月29日提交首份上市年報（10-K），揭露截至9月30日止財年營收僅39.4萬美元，營業費用倍增至1,570萬美元，經營虧損擴大至1,610萬美元。公司帳面現金1,790萬美元，年燒錢率1,200萬美元，管理層預估現金將在一年內用盡，會計師出具持續經營疑慮意見。Matternet寄望2027下半年新機型M3商業化，但尚未取得FAA型別認證；公司正尋求債股融資並已聘請前Joby財務長掌財務。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-31",
+  "published": "2026-12-31T04:20+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://dronexl.co/2026/12/28/penghu-underwater-drone-tianhe-defense-taiwan": {
   "id": "54ff419f4a7d",
   "url": "https://dronexl.co/2026/12/28/penghu-underwater-drone-tianhe-defense-taiwan",
@@ -2291,6 +2781,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://dronexl.co/2026/12/30/dji-wa160-360-drone-leak-neo-3-images-removed-fly-app": {
+  "id": "cedb134de927",
+  "url": "https://dronexl.co/2026/12/30/dji-wa160-360-drone-leak-neo-3-images-removed-fly-app",
+  "title_orig": "DJI App Code Names a New 360 Drone, and the Neo 3's Pictures Are Gone",
+  "title_zh": "DJI App 程式碼現神秘新機 WA160 疑為 360 度相機無人機 Neo 3 圖資卻悄悄消失",
+  "summary_zh": "科技媒體 DroneNR 拆解 DJI Fly 1.21.22 及 DJI Mimo 2.14.0 兩款 Android App 程式碼，發現未發表產品代號「WA160」，資料夾命名為「dual_fisheye_stitching」（雙魚眼拼接），並支援 10-bit D-Log M 色彩配置，推測為具備雙魚眼鏡頭的 360 度相機無人機。同版本 App 中，先前存在的 Neo 3 產品圖、Logo、啟動影片及 RC600 控制器圖資全數移除，但程式碼仍保留產品名稱。DJI 官方未證實兩款新機資訊，且美國 FCC 自 2025 年 12 月 22 日起暫停核發 DJI 新機認證，美區上市時程成最大變數。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T20:20+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://dronexl.co/2026/12/29/dji-mini-5-pro-after-one-year-flytpath-best-travel-drone-2026": {
   "id": "bfd077445c1f",
   "url": "https://dronexl.co/2026/12/29/dji-mini-5-pro-after-one-year-flytpath-best-travel-drone-2026",
@@ -2322,6 +2828,22 @@
   "published": "2026-12-29T03:30+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://dronexl.co/2026/12/30/blm-drones-off-highway-vehicles-proposed-rule": {
+  "id": "7a9262702bc8",
+  "url": "https://dronexl.co/2026/12/30/blm-drones-off-highway-vehicles-proposed-rule",
+  "title_orig": "BLM Would Write Drones Into Its Off-Road Vehicle Rules by Name",
+  "title_zh": "美國內政部欲將無人機納入越野車規範 明訂使用範圍",
+  "summary_zh": "美國內政部（BLM）於12月28日提出新規則草案，將無人機明確列入「越野車」定義，規範其在245萬英畝公共土地上的起降與飛行區域。草案允許在開放區域使用，限制於受限或封閉區域，並開放地方主管在特定荒野區域允許飛行。公眾可於2027年2月26日前於 regulations.gov 提交意見。",
+  "source": "DroneXL",
+  "feed": "DroneXL",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T20:40+08:00",
+  "translated": true,
+  "model": "groq::openai/gpt-oss-120b"
  },
  "https://dronexl.co/2026/12/28/iranian-kurdish-camp-erbil-drone-party-says-six-shaheds": {
   "id": "6523867b68d3",
@@ -2441,6 +2963,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://dronedj.com/2026/12/30/dji-drone-us-fcc-ban-2": {
+  "id": "0b8d466a9a77",
+  "url": "https://dronedj.com/2026/12/30/dji-drone-us-fcc-ban-2",
+  "title_orig": "The FCC just closed another door for DJI-linked drones in the US",
+  "title_zh": "美國FCC再收緊管制 九家DJI貼牌商及極飛農業無人機遭限制進口銷售",
+  "summary_zh": "美國聯邦通訊委員會（FCC）依據2025財年國防授權法案第1709條，發布公告DA 26-1374，限制九家被認定為「DJI白牌實體」的公司及其關係企業進口銷售產品，包含Anzu Robotics、Cogito Tech等；中國農業無人機廠極飛（XAG）亦因不同原因遭同步列管。管制範圍涵蓋已取得FCC裝置認證的產品，意即過往獲準不代表得以持續銷售。此舉進一步堵截DJI技術透過換牌方式進入美國市場管道，對製造商、分銷商與零售商影響深遠。",
+  "source": "DroneDJ",
+  "feed": "DroneDJ",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-30",
+  "published": "2026-12-30T19:42+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://dronedj.com/2026/12/29/neo-2-firmware-dji-drone": {
   "id": "8a4800986799",
   "url": "https://dronedj.com/2026/12/29/neo-2-firmware-dji-drone",
@@ -2456,6 +2994,22 @@
   "published": "2026-12-29T21:37+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji": {
+  "id": "812374ed2b72",
+  "url": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji",
+  "title_orig": "DJI Mini 5 Pro owners, it’s time for a software check",
+  "title_zh": "DJI Mini 5 Pro 推新韌體 修正已知問題建議更新",
+  "summary_zh": "大疆創新針對 Mini 5 Pro 無人機釋出最新韌體更新，將機身韌體升級至 v01.00.1000 版本，同步更新相容的遙控器（RC Pro 2、RC 2、RC-N3、RC-N2）與 DJI Fly App（v1.21.22）。官方釋出說明僅提及修正已知問題，未新增攝影模式或飛行功能。由於 Mini 5 Pro 整合 1 吋感測器、LiDAR 避障與 ActiveTrack 等先進系統，官方建議飛手將韌體更新列入飛行前例行檢查，以確保系統穩定。須注意更新後相機設定會重置，使用者需重新調整曝光、解析度等偏好設定。",
+  "source": "DroneDJ",
+  "feed": "DroneDJ",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T19:16+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://dronedj.com/2026/12/15/terra-drone-b1-interceptor-japan": {
   "id": "d378913ee3a8",
@@ -2585,6 +3139,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://dronedj.com/2026/12/30/insta360-toast-digital-photo-display": {
+  "id": "644b516b7448",
+  "url": "https://dronedj.com/2026/12/30/insta360-toast-digital-photo-display",
+  "title_orig": "Insta360 Toast gives your favorite photos a tiny new home",
+  "title_zh": "Insta360 推 Toast 彩色電子墨水相框 無人機航拍作品隨時賞",
+  "summary_zh": "Insta360 推出售價 74.99 美元的 Toast 行動式電子墨水相框，具備 3.7 吋六色螢幕、重 43 克，無需插電即可顯示照片。該裝置採用電子墨水技術反射環境光，呈現紙質質感，支援超過 6 萬種原生色彩。無人機飛手可透過 App 將航拍照片傳輸至裝置，讓珍貴的空拍作品不再沉睡於手機相簿或 SD 卡，而是常駐桌面隨時欣賞。",
+  "source": "DroneDJ",
+  "feed": "DroneDJ",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-30",
+  "published": "2026-12-30T18:57+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://dronedj.com/2026/12/29/dji-drone-security-europe-etdl": {
   "id": "b761cd8cae94",
   "url": "https://dronedj.com/2026/12/29/dji-drone-security-europe-etdl",
@@ -2600,6 +3170,22 @@
   "published": "2026-12-29T21:02+08:00",
   "translated": true,
   "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://dronedj.com/2026/12/30/dji-phantom-4-drone-support": {
+  "id": "dc3e07acd0ea",
+  "url": "https://dronedj.com/2026/12/30/dji-phantom-4-drone-support",
+  "title_orig": "DJI says goodbye to four drones that changed commercial flying",
+  "title_zh": "DJI宣佈停止服務四款經典企業無人機與教學機器人 12月31日截止",
+  "summary_zh": "大疆創新（DJI）宣佈將於2026年12月31日停止為Phantom 4 RTK、Phantom 4 Multispectral、Mavic 2 Enterprise Advanced（含RTK SE版）三大企業無人機系列，以及RoboMaster S1、EP、EP Core三款教學機器人提供產品諮詢、技術支援與維修服務。這些機型曾推動測繪、多光譜巡檢與工業級應用普及，DJI表示因產品生命週期與技術迭代需騰挪資源給新產品。",
+  "source": "DroneDJ",
+  "feed": "DroneDJ",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-31",
+  "published": "2026-12-31T03:09+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://dronedj.com/2026/12/04/aero-velocity-ucommune-drone-us": {
   "id": "2640c961d453",
@@ -2632,6 +3218,28 @@
   "published": "2026-12-05T15:16+08:00",
   "translated": true,
   "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://www.epochtimes.com/b5/26/12/30/n14916763.htm": {
+  "id": "ad7fc4c5b5cc",
+  "url": "https://www.epochtimes.com/b5/26/12/30/n14916763.htm",
+  "title_orig": "國防大亨拉奇批《紐時》淡化古巴無人機威脅",
+  "title_zh": "安杜裡爾創辦人拉奇嗆紐時淡化古巴無人機威脅 押100萬美元賭局挑戰專家",
+  "summary_zh": "安杜裡爾工業聯合創辦人帕爾默·拉奇在X平臺痛批《紐約時報》引述專家淡化古巴無人機威脅，稱這些專家為打擊川普而胡說八道。拉奇指出古巴哈瓦那距佛州基韋斯特僅166公里，並以公開情報分析斷言古巴展示的無人機（含天行者X8）皆能輕易飛抵美國本土，甚至開出100萬美元現金賭注，邀請荷蘭PAX與挪威IFS兩機構實測驗證。川普稍早下令F-35空襲古巴哈瓦那港武器倉庫，稱內藏無人機、水下與水面無人載具構成威脅。拉奇反駁外界將古巴無人機貶為「業餘航模」，強調其可掛載蘇聯製ARS-57高爆彈頭，且天行者X8載重足夠、續航可達200英里以上。",
+  "source": "大紀元新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T14:09+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b",
+  "also": [
+   {
+    "source": "TVBS新聞網",
+    "url": "https://news.tvbs.com.tw/world/4072609"
+   }
+  ]
  },
  "https://www.unmannedairspace.info/counter-uas-systems-and-policies/ukraines-brave1-market-surpasses-one-million-orders-for-unmanned-systems": {
   "id": "1f131e4d7a40",
@@ -3031,6 +3639,38 @@
   "translated": false,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-military-strike-on-cuba-identifying-the-dividing-line-between-low-risk-and-high-risk-drone-threats": {
+  "id": "1a5d0787041a",
+  "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-military-strike-on-cuba-identifying-the-dividing-line-between-low-risk-and-high-risk-drone-threats",
+  "title_orig": "US military strike on Cuba – identifying the dividing line between low-risk and high-risk drone threats",
+  "title_zh": "美軍空襲古巴：劃分低風險與高風險無人機威脅的關鍵界線",
+  "summary_zh": "針對美軍12月28日空襲哈瓦那港無人機開發組裝廠，分析指出判定敵方無人機威脅等級的兩大關鍵技術為推進系統與通訊系統。噴射推進無人機速度超過350公里/時（可達600公里/時）將大幅增加偵測攔截難度；採用網狀通訊（MANET）、衛星通訊或專用波段跳躍波形、不依賴商用元件的通訊系統，則幾乎免疫傳統射頻偵測與干擾。烏克蘭戰場已進入第七代無人機對抗，俄羅斯大量使用中國製網狀資料機與路由器。專家建議，掌握敵方擁有多少噴射引擎無人機，或許是衡量其無人機技術能力最直接指標。",
+  "source": "Unmanned Airspace",
+  "feed": "Unmanned Airspace",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-29",
+  "published": "2026-12-29T23:50+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://www.chinatimes.com/realtimenews/20261230002207-260408": {
+  "id": "df796ba338ef",
+  "url": "https://www.chinatimes.com/realtimenews/20261230002207-260408",
+  "title_orig": "美襲古巴》美狠打哈瓦那港 凸顯陸國防供應鏈風險",
+  "title_zh": "美軍F-35空襲古巴哈瓦那港 專家：凸顯國防供應鏈與關鍵基礎設施防護風險",
+  "summary_zh": "美國出動4架F-35戰機投下32枚小直徑炸彈空襲古巴哈瓦那港，目標為疑似無人機設施與造船廠。川普聲稱古巴在當地建造、組裝並測試攻擊無人機，構成直接威脅。中國軍事研究員張軍社分析，此舉凸顯國防供應鏈安全與軍民兩用裝置防護的重要性，中國應汲取教訓，加強關鍵工業設施、能源、物流與通訊基礎設施的生存力與持續運作力，並建立民用產能快速轉軍用的動員機制。烏克蘭戰爭已證明供應鏈韌性關鍵，哈瓦那遇襲將短期削弱古巴部署輕型無人系統進行非對稱作戰的能力。",
+  "source": "中時新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T05:01+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://www.fountmedia.io/article/458503": {
   "id": "89985bf191f2",
   "url": "https://www.fountmedia.io/article/458503",
@@ -3272,6 +3912,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://leho.com.tw/archives/465792": {
+  "id": "51f8339ed15e",
+  "url": "https://leho.com.tw/archives/465792",
+  "title_orig": "無人機產業2026年迎結構轉型 供應鏈產能缺口成考驗",
+  "title_zh": "無人機產業2026年迎結構轉型 供應鏈產能缺口成考驗",
+  "summary_zh": "《DRONELIFE》報導指出，2026年全球無人機產業將迎來關鍵轉折。美國市場加速擺脫外國製無人機依賴，資金湧入軍事與軍民兩用技術，反無人機技術升為國家戰略重點。然而，政策推動本土供應鏈自給自足下，製造產能不足的結構性缺口浮現。業界評估標準從追求新功能轉向重視穩定性與一致性，焦點更快速轉移至大規模量產能力。公共安全機構傾向採購整合硬體、軟體與訓練的單一方案；測繪業對高斯灑點法有興趣但買氣未跟上，維護清潔等實體作業應用關注度仍低。",
+  "source": "leho",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T00:00+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://www.epochtimes.com/b5/26/12/29/n14916296.htm": {
   "id": "6b73d69adfd3",
   "url": "https://www.epochtimes.com/b5/26/12/29/n14916296.htm",
@@ -3295,6 +3951,10 @@
    {
     "source": "Euronews",
     "url": "https://www.msn.com/en-xl/news/other/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border/ar-AA2kxoue"
+   },
+   {
+    "source": "香港新聞網",
+    "url": "https://www.hkcna.hk/hk/content/s6b34f0b9e4b0a99eedc7273c.html"
    }
   ]
  },
@@ -3313,6 +3973,86 @@
   "published": "2026-12-25T22:53+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://finance.yahoo.com/technology/ai/articles/fullerton-drone-lab-secures-100-175600314.html": {
+  "id": "6e937be0be3a",
+  "url": "https://finance.yahoo.com/technology/ai/articles/fullerton-drone-lab-secures-100-175600314.html",
+  "title_orig": "Fullerton Drone Lab secures $100,000 to integrate quantum AI into autonomous systems",
+  "title_zh": "富勒頓無人機實驗室獲 10 萬美元 推動量子 AI 融入自主系統教學",
+  "summary_zh": "加州富勒頓學院無人機實驗室獲得加州「量子 FAST 挑戰賽」約 10 萬美元補助，啟動為期兩年的「自主系統量子 AI」計畫。作為全州 17 獲選計畫中唯一擔任主導機構的社群大學，將開發四門新課程與證書學程，建置「量子應用沙盒」讓學生將理論應用於自主系統。合作夥伴含加州州立大學富勒頓分校、加州大學爾灣分校及業界廠商，預計惠及 60 名學生，銜接現有無人機與自主系統學士學位，並配合柏克萊中心先進技術訓練設施建置，培育航太、國防與智慧自動化高需求人才。",
+  "source": "Yahoo Finance",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "education",
+  "date": "2026-12-30",
+  "published": "2026-12-30T17:57+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://www.unmannedairspace.info/counter-uas-systems-and-policies/south-korean-industry-and-military-experts-discuss-hard-kill-counter-drone-deployment": {
+  "id": "baa74d53c0b1",
+  "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/south-korean-industry-and-military-experts-discuss-hard-kill-counter-drone-deployment",
+  "title_orig": "South Korean industry and military experts discuss hard-kill counter-drone deployment",
+  "title_zh": "南韓軍工學界研討硬殺傷反無人機部署 攔截機與AI決策成焦點",
+  "summary_zh": "南韓反無人機產業協會與Airbility聯合舉辦專家研討會，逾50名軍政產學代表討論硬殺傷反無人機系統實戰部署。與會者分享攔截無人機實戰案例與測試資料，探討以物理攔截補足電子干擾不足，特別針對光纖導引與自主無人機無懼射頻干擾的特性。議題涵蓋不使用炸藥捕獲敵機、關鍵基礎設施防護、都市作戰環境、AI輔助決策，以及加速採購、獨立測試認證、開放指揮管制標準與責任劃分等課題。研討會將作為國家無人機與反無人機轉型策略的後續推動依據。",
+  "source": "Unmanned Airspace",
+  "feed": "Unmanned Airspace",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T00:59+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://www.ntdtv.com/b5/2026/12/30/a104163769.html": {
+  "id": "5041718b4123",
+  "url": "https://www.ntdtv.com/b5/2026/12/30/a104163769.html",
+  "title_orig": "白宮反恐主管點名大疆 控伊朗援古巴無人機",
+  "title_zh": "白宮反恐主管點名大疆 控伊朗援古巴無人機威脅美本土",
+  "summary_zh": "白宮反恐事務主管戈爾卡指稱，古巴獲得伊朗軍事援助與無人機操作訓練，並點名中國大疆無人機。戈爾卡強調古巴使用的是軍事裝備級單程攻擊無人機，非民用機種，且具備飛抵美國本土能力，甚至威脅川普海湖莊園。路透社披露，去年夏天川普即收到以色列情報，顯示伊朗可能向古巴提供攻擊型無人機。美媒報導今春約有300架來源不明無人機運往古巴。古巴駐伊朗大使揚言必要時對美發動軍事打擊，伊朗前代理總統穆赫貝爾公開敦促古巴反擊。",
+  "source": "新唐人電視台",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T00:00+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://www.unmannedairspace.info/uncategorized/autoflight-2-tonne-cargo-evtols-start-trial-flights-in-complex-hong-kong-airspace": {
+  "id": "1f471b70de16",
+  "url": "https://www.unmannedairspace.info/uncategorized/autoflight-2-tonne-cargo-evtols-start-trial-flights-in-complex-hong-kong-airspace",
+  "title_orig": "Autoflight 2-tonne cargo eVTOLs start trial flights in complex Hong Kong airspace",
+  "title_zh": "AutoFlight 2噸級貨運 eVTOL 在香港複雜空域展開試飛",
+  "summary_zh": "中國電動垂直起降飛行器（eVTOL）開發商 AutoFlight 宣佈，旗下最大起飛重量 2,000 公斤、酬載 400 公斤的 V2000CG CarryAll 已在香港「監管沙盒 X」計畫下完成首飛示範。自 12 月 9 日起於梅窩試飛至今，累計 10 個飛行日、31 架次，驗證多旋翼模式效能、緊急應變與營運安全。該機型為全球首款取得中國民航局型別、生產、適航三證，並獲印尼民航局驗證型別證的噸級 eVTOL。AutoFlight 高階副總裁謝科林表示，香港獨特地理環境為大型無人 eVTOL 提供機會，測試經驗將為跨境貨運、離島物流及大灣區客運奠基，試飛計畫預計持續至 2027 年 1 月 22 日。",
+  "source": "Unmanned Airspace",
+  "feed": "Unmanned Airspace",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T18:34+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://www.unmannedairspace.info/latest-news-and-information/ukraine-allocates-eur-1-billion-from-eu-loan-to-expand-defence-production-including-c-uas": {
+  "id": "7f0fcca08ae4",
+  "url": "https://www.unmannedairspace.info/latest-news-and-information/ukraine-allocates-eur-1-billion-from-eu-loan-to-expand-defence-production-including-c-uas",
+  "title_orig": "Ukraine allocates EUR 1 billion from EU loan to expand defence production, including C-UAS",
+  "title_zh": "烏克蘭將斥資10億歐元擴充國防產能 涵蓋無人機與反無人機系統",
+  "summary_zh": "烏克蘭部長會議於12月29日透過草案協議，計畫從歐盟「烏克蘭支援貸款」2027年撥款中調撥10億歐元，透過「烏克蘭支援儀器」擴充國防生產能力。資金將聚焦三大優先領域：防空與反導系統、飛彈彈藥、以及無人系統（含反無人機能力）。烏克蘭國防部將作為執行主體，與歐盟執委會國防產業與太空總局（DG DEFIS）合作，旨在強化烏歐防產合作、擴大產能並整合烏克蘭國防工業進入歐洲產業基礎。此筆撥款屬於高達900億歐元貸款計畫的一部分，烏克蘭2026年已獲283億歐元國防資助。",
+  "source": "Unmanned Airspace",
+  "feed": "Unmanned Airspace",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T23:51+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://www.taisounds.com/news/content/77/317903": {
   "id": "cd14730431b3",
@@ -3912,6 +4652,28 @@
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
  },
+ "https://www.ukri.org/news/drones-to-the-rescue-uk-dual-use-projects-receive-15-8-million": {
+  "id": "7382a1eba1be",
+  "url": "https://www.ukri.org/news/drones-to-the-rescue-uk-dual-use-projects-receive-15-8-million",
+  "title_orig": "Drones to the rescue: UK dual use projects receive £15.8 million",
+  "title_zh": "英國雙重用途無人機專案獲1580萬英鎊資助",
+  "summary_zh": "英國創新署（Innovate UK）宣佈投入1580萬英鎊，資助25項雙重用途無人機協作研發專案，以強化國家安全與擴大產業供應鏈。重點專案包含：牛津Skyfly Technologies研發可垂直起降、載重200公斤、航程超過300英里的AXE Cargo重型無人機；伯明罕ASAR開發自主搜救無人機，結合傷亡偵測與遠端監測；普利茅斯Acua Ocean推動「SENTINEL」專案，從無人水面艇部署海基反無人機系統；倫敦CHAMELEON-P專案則針對監獄環境，偵測、攔截並安全回收走私違禁品的無人機。",
+  "source": "ukri",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T00:00+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b",
+  "also": [
+   {
+    "source": "Unmanned Airspace",
+    "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/acua-secures-uk-funding-for-offshore-counter-drone-usv-project"
+   }
+  ]
+ },
  "https://www.asahi.com/ajw/articles/17125087": {
   "id": "5e14b20c604e",
   "url": "https://www.asahi.com/ajw/articles/17125087",
@@ -3991,6 +4753,22 @@
   "published": "2026-12-15T09:02+08:00",
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=71faa88c-d74b-4d32-9cfa-0a20b1dd9662": {
+  "id": "cc641094034d",
+  "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=71faa88c-d74b-4d32-9cfa-0a20b1dd9662",
+  "title_orig": "《DJ在線》面板供應鏈轉攻無人機，搶軍工商機",
+  "title_zh": "面板供應鏈轉攻無人機 搶軍工商機 中光電、正達拚轉型",
+  "summary_zh": "面板產業面臨需求趨緩與價格競爭，臺廠轉型佈局無人機市場。中光電旗下智慧機器人與美商AEVEX合作，爭取臺美歐政府標案，四軸偵察機已獲美認證規劃出貨，日市場看好警消需求；正達與AERKOMM合作切入中型軍規無人機，苗栗廠11月小量出貨，美歐擴產中，並獲中東十年長約。兩公司2027年為觀察轉型效益關鍵年，但軍工採購涉預算、認證等變數，能否轉化獲利仍待觀察。",
+  "source": "MoneyDJ理財網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T10:57+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://www.msn.com/zh-tw/news/world/%E5%B7%9D%E6%99%AE%E5%8B%95%E6%AD%A6%E6%89%93%E5%8F%A4%E5%B7%B4%E6%83%B9%E8%AD%B0-%E7%99%BD%E5%AE%AE%E7%A8%B1%E6%AF%80%E7%84%A1%E4%BA%BA%E6%A9%9F%E5%A8%81%E8%84%85-%E5%9C%8B%E6%9C%83%E6%8F%9A%E8%A8%80%E6%96%B7%E7%B6%93%E8%B2%BB%E5%97%86-%E6%B2%92%E9%80%9A%E5%A0%B1/ar-AA2kupdd": {
   "id": "f4eaac95612c",
@@ -4199,6 +4977,22 @@
   "published": "2026-12-17T17:16+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://www.upmedia.mg/tw/lifestyle/3c/278193": {
+  "id": "00d3648d4595",
+  "url": "https://www.upmedia.mg/tw/lifestyle/3c/278193",
+  "title_orig": "碳基科技增設1,500坪新廠房 擴大海空無人載具產業布局",
+  "title_zh": "碳基科技增租臺中1,500坪廠房 拓展海空無人載具產能",
+  "summary_zh": "碳基科技（7719）簽訂十年長約承租臺中工業區1,500坪新廠房，面積為現有廠辦2.4倍。擴廠將提升航太複合材料與中大型無人機製造產能，並建置無人船專業生產線，涵蓋船體製造至測試驗證完整製程，正式跨足無人艇產業。董事長陳文宏表示，將結合子公司思沃智創 AI 自主導控技術，打造海空並進的無人載具事業體，朝國際級無人載具科技企業邁進。",
+  "source": "上報",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T15:17+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E6%A0%B8%E5%BF%83%E4%BE%9B%E6%87%89%E9%8F%88%E9%BB%9E%E5%B0%87%E9%8C%84-%E6%89%93%E4%B8%8D%E5%9E%AE%E7%9A%84%E7%AB%8B%E9%AB%94%E9%98%B2%E7%A6%A6%E7%B6%B2-%E4%BD%8E%E8%BB%8C%E8%A1%9B%E6%98%9F%E9%9F%8C%E6%80%A7%E9%80%9A%E8%A8%8A-%E7%84%A1%E4%BA%BA%E6%A9%9F%E5%8F%8D%E5%88%B6%E7%B3%BB%E7%B5%B1%E8%88%87-%E5%B9%B3%E6%88%B0%E8%BD%89%E6%8F%9B-045725967.html": {
   "id": "043b1f454685",
@@ -4584,6 +5378,22 @@
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
  },
+ "https://www.unmannedairspace.info/uncategorized/ehang-lanka-awarded-aoc-from-sri-lankas-caa-first-evtol-commercial-flights-next-year": {
+  "id": "362b4306b143",
+  "url": "https://www.unmannedairspace.info/uncategorized/ehang-lanka-awarded-aoc-from-sri-lankas-caa-first-evtol-commercial-flights-next-year",
+  "title_orig": "EHang Lanka awarded AOC from Sri Lanka’s CAA – first eVTOL commercial flights next year",
+  "title_zh": "EHang斯里蘭卡子公司獲頒營運許可證 將執行全球首個中國境外eVTOL商業載客飛行",
+  "summary_zh": "億航智慧旗下斯里蘭卡營運主體EHang Lanka International獲得該國民航局（CAASL）核發營運許可證（AOC），授權以EH216-S無人駕駛電動垂直起降機（eVTOL）執行商業載客運輸、定點航線與訓練任務。這是中國境外首張發給eVTOL商業營運的AOC。億航計畫2027上半年在世界遺產獅子巖投入6架EH216-S營運，並展示低空空管平臺；斯里蘭卡多部會官員已完成相關監管訓練。",
+  "source": "Unmanned Airspace",
+  "feed": "Unmanned Airspace",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-31",
+  "published": "2026-12-31T04:09+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://finance.yahoo.com/markets/stocks/articles/ondas-18-week-still-down-195214531.html": {
   "id": "a4da70cb5f76",
   "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-18-week-still-down-195214531.html",
@@ -4868,6 +5678,60 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://www.wtxl.com/northeast-tallahassee/amazon-prime-air-drone-delivery-takes-flight-in-tallahassee-making-it-a-first-for-north-florida": {
+  "id": "82677e4676ef",
+  "url": "https://www.wtxl.com/northeast-tallahassee/amazon-prime-air-drone-delivery-takes-flight-in-tallahassee-making-it-a-first-for-north-florida",
+  "title_orig": "Amazon Prime Air drone delivery takes flight in Tallahassee, making it a first for North Florida",
+  "title_zh": "Amazon Prime Air無人機配送服務進駐塔拉哈西 成北佛州首例",
+  "summary_zh": "Amazon Prime Air無人機配送服務於12月26日在佛州塔拉哈西正式啟動，成為北佛州首個提供該服務的社群。服務範圍涵蓋Mahan Drive履約中心半徑7.5英里內的合格客戶，可配送重達5磅的包裹，最快30分鐘送達。居民實測收件體驗良好，僅有輕微噪音。塔拉哈西加入坦帕，成為佛州第二個享有Amazon無人機配送的城市。",
+  "source": "WTXL ABC 27",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-30",
+  "published": "2026-12-30T20:44+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://www.wenweipo.com/a/202612/31/AP6b356f86e4b0ab208cde3408.html": {
+  "id": "636615760f78",
+  "url": "https://www.wenweipo.com/a/202612/31/AP6b356f86e4b0ab208cde3408.html",
+  "title_orig": "無人機巡郊野及海底管線 智慧管網護航北都",
+  "title_zh": "香港燃氣公司匯入無人機巡檢郊野與海底管線提升安全",
+  "summary_zh": "面對北部都會區人口與產業用氣需求增加，香港燃氣公司利用智慧管網與無人機進行管線偵查。首個沙盒專案在郊野公園 14 公里管線以空拍檢測漏氣與山泥；第二專案在深圳至大埔 35 公里海底管線以海面觀測氣泡與違規船隻，發現異常即通報海事處，提升巡檢效率與安全。",
+  "source": "香港文匯網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "application",
+  "date": "2026-12-30",
+  "published": "2026-12-30T14:53+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://www.chinatimes.com/realtimenews/20261230004854-260409": {
+  "id": "a1cf9e87b9f9",
+  "url": "https://www.chinatimes.com/realtimenews/20261230004854-260409",
+  "title_orig": "陸公布《反間諜法實施條例》 納AI、無人機犯罪 禁拍國安人員執法",
+  "title_zh": "大陸公佈《反間諜法實施條例》 新增AI與無人機犯罪規範",
+  "summary_zh": "中國國務院於12月30日發布《反間諜法實施條例》，將於2027年2月1日生效。新條例擴大危害國安行為範圍，首次納入利用人工智慧與無人機等技術實施的違法犯罪，並明訂禁止拍攝國安人員執法過程。違規者最高罰款1萬元人民幣，並加強企業與社會組織的國安風險排查與人員審查。",
+  "source": "中時新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T08:30+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b",
+  "also": [
+   {
+    "source": "中央廣播電臺",
+    "url": "https://www.rti.org.tw/news?uid=3&pid=1060630"
+   }
+  ]
+ },
  "https://www.techritual.com/engineering/en/news/eng-9ffdcd7a": {
   "id": "d0fe00d140d5",
   "url": "https://www.techritual.com/engineering/en/news/eng-9ffdcd7a",
@@ -5050,6 +5914,22 @@
   "translated": false,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://www.msn.com/en-us/news/other/long-before-cuba-strike-us-intel-exposed-drones-and-warfare-training-iran-and-china-gave-havana/ar-AA2kAdxq": {
+  "id": "d531fbae4c38",
+  "url": "https://www.msn.com/en-us/news/other/long-before-cuba-strike-us-intel-exposed-drones-and-warfare-training-iran-and-china-gave-havana/ar-AA2kAdxq",
+  "title_orig": "Long before Cuba strike, US intel exposed drones and warfare training Iran and China gave Havana",
+  "title_zh": "美情報早揭古巴獲伊朗、中國無人機與作戰訓練 為空襲埋伏筆",
+  "summary_zh": "美國情報機構早已掌握古巴從伊朗、中國等敵對國家取得無人機與作戰訓練的情資，為近期空襲哈瓦那港提供依據。報導回顧古巴導彈危機歷史，指出古巴長期作為對手在西半球的戰略前哨，此次美軍行動並非孤立事件，而是基於長期情報蒐積與威脅評估。",
+  "source": "Just The News",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T03:54+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://www.msn.com/en-ph/money/economy/japan-boosts-defense-spending-with-82-8b-budget-amid-china-tensions/ar-AA2klEwJ": {
   "id": "7830ee57eb1f",
   "url": "https://www.msn.com/en-ph/money/economy/japan-boosts-defense-spending-with-82-8b-budget-amid-china-tensions/ar-AA2klEwJ",
@@ -5065,6 +5945,38 @@
   "published": "2026-12-26T09:04+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://ocj.com/2026/12/animal-rights-groups-leverage-drones-and-ai-against-farmers": {
+  "id": "c02f9894126f",
+  "url": "https://ocj.com/2026/12/animal-rights-groups-leverage-drones-and-ai-against-farmers",
+  "title_orig": "Animal rights groups leverage drones and AI against farmers",
+  "title_zh": "動保團體善用無人機與 AI 監控農場 農民呼籲列關鍵基礎設施限飛",
+  "summary_zh": "動保組織 Direct Action Everywhere 宣佈在加州訓練 9 名持照無人機駕駛，利用空拍搭配 AI 分析蒐集畜牧場糞便處理、廢棄物系統等畫面作為運動素材。動物農業聯盟向 FAA 陳情，要求將農業設施納入關鍵基礎設施限制無人機飛行；同時提醒農民依聯邦法不可自行擊落無人機，否則恐觸法。",
+  "source": "Ohio's Country Journal",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-30",
+  "published": "2026-12-30T20:10+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://www.msn.com/en-us/news/other/from-deep-strikes-to-interceptors-reactive-drone-engineer-identifies-ukraine-s-three-major-drone-breakthroughs-in-2026/ar-AA2kCZdZ": {
+  "id": "fd541f37de12",
+  "url": "https://www.msn.com/en-us/news/other/from-deep-strikes-to-interceptors-reactive-drone-engineer-identifies-ukraine-s-three-major-drone-breakthroughs-in-2026/ar-AA2kCZdZ",
+  "title_orig": "From deep strikes to interceptors: Reactive Drone engineer identifies Ukraine’s three major drone breakthroughs in 2026",
+  "title_zh": "烏克蘭 2026 年三大無人機突破：從深度打擊到攔截機",
+  "summary_zh": "烏克蘭國防製造業在 2026 年邁向管制出口與西方合資合作關鍵步驟。受訪工程師指出三大突破：一、遠端攻擊無人機實現戰略縱深打擊；二、攔截型無人機具備對抗敵方空中威脅能力；三、產業鏈整合加速，建立多項與西方夥伴的合資企業，推動技術轉移與量產。",
+  "source": "The New Voice of Ukraine",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T18:00+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://hoodline.com/2026/12/amazon-delivery-drones-start-buzzing-over-parts-of-leawood-this-week": {
   "id": "4b43c8d8f1b7",
@@ -5194,6 +6106,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://www.msn.com/zh-tw/news/other/10%E8%BB%8D%E5%9C%98%E6%8C%87%E6%8F%AE%E5%AE%98%E9%82%B5%E4%B8%AD%E5%B0%87%E5%8B%97%E5%8B%89%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%AB%B6%E8%B3%BD%E5%AE%98%E5%85%B5-%E5%8B%89%E5%BC%B7%E5%8C%96%E6%88%B0%E8%A1%93%E9%81%8B%E7%94%A8/ar-AA2kBS8L": {
+  "id": "005183a460db",
+  "url": "https://www.msn.com/zh-tw/news/other/10%E8%BB%8D%E5%9C%98%E6%8C%87%E6%8F%AE%E5%AE%98%E9%82%B5%E4%B8%AD%E5%B0%87%E5%8B%97%E5%8B%89%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%AB%B6%E8%B3%BD%E5%AE%98%E5%85%B5-%E5%8B%89%E5%BC%B7%E5%8C%96%E6%88%B0%E8%A1%93%E9%81%8B%E7%94%A8/ar-AA2kBS8L",
+  "title_orig": "10軍團指揮官邵中將勗勉無人機競賽官兵 勉強化戰術運用",
+  "title_zh": "10軍團指揮官邵中將嘉勉無人機競賽優異官兵 勉強化戰術運用",
+  "summary_zh": "10軍團指揮官邵中將頒發禮券嘉勉「下半年無人機訓測評鑑」及「總統盃無人機競賽」表現優異官兵，肯定部隊投入無人機訓練精進技能的努力，並勉勵持續強化戰術運用。臨近元旦春節連假，邵指揮官另提醒官兵注意交通安全、遵守軍法紀律。",
+  "source": "青年日報",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "education",
+  "date": "2026-12-30",
+  "published": "2026-12-30T16:39+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
  "https://www.peopo.org/news/869258": {
   "id": "24b86172417c",
   "url": "https://www.peopo.org/news/869258",
@@ -5257,6 +6185,38 @@
   "published": "2026-12-27T01:00+08:00",
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
+ },
+ "https://news.tvbs.com.tw/world/4072548": {
+  "id": "7f245ba4bbad",
+  "url": "https://news.tvbs.com.tw/world/4072548",
+  "title_orig": "川普炸古原因是它？路透：以色列告知伊朗援古巴無人機 鎖定海湖莊園",
+  "title_zh": "路透：以色列告知伊朗援古巴無人機鎖定海湖莊園 川普遇襲主因曝光",
+  "summary_zh": "路透社報導，以色列情報顯示伊朗提供古巴無人機，鎖定川普佛州海湖莊園為目標，並計畫2025年發動攻擊。內塔尼亞胡曾向川普通報威脅，委內瑞拉馬杜羅涉嫌協助。伊朗否認指控，但美情報機構評估威脅可信，促使川普競選期間安保升級。",
+  "source": "TVBS新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T09:45+08:00",
+  "translated": false,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://www.msn.com/en-us/technology/general/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/ar-AA2kD2kR": {
+  "id": "1a903b161a10",
+  "url": "https://www.msn.com/en-us/technology/general/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/ar-AA2kD2kR",
+  "title_orig": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+  "title_zh": "美特種作戰司令部與陸戰隊接裝自主反無人機系統 時速近200英里可擊落Shahed",
+  "summary_zh": "美國特種作戰司令部（SOCOM）與陸戰隊最新接裝一款自主反無人機無人機，最高時速近200英里（約322公里），具備攔截伊朗製Shahed攻擊無人機等高速標的的能力。此係統屬五角大廈擴充自主武庫的最新成果，強化前線部隊對低空威脅的即時反制火力。",
+  "source": "Defense News",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "industry",
+  "date": "2026-12-30",
+  "published": "2026-12-30T19:36+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://www.fox.com/watch/clip/fmc-b5qrk5wofu2m14sk/drone-expert-warns-cheap-commercial-drones-can-easily-be-weaponized": {
   "id": "0fe3818bcce7",
@@ -5466,6 +6426,22 @@
   "translated": true,
   "model": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b"
  },
+ "https://news.tvbs.com.tw/life/4072523": {
+  "id": "dc01e62b48c0",
+  "url": "https://news.tvbs.com.tw/life/4072523",
+  "title_orig": "郵局「無人機送包裹」再擴大！明年增6路線 太平山、阿里山入列",
+  "title_zh": "郵局擴大無人機送貨服務 明年新增六條路線包括太平山、阿里山",
+  "summary_zh": "臺灣郵政公司宣佈將於明年再增設六條無人機配送路線，涵蓋太平山、阿里山等觀光景點，持續擴大無人機送包裹的服務範圍。此舉結合AI與物流平臺，提升偏遠山區的郵遞效率，並與國際物流業者合作測試相關技術。",
+  "source": "TVBS新聞網",
+  "feed": "Bing News",
+  "lang": "zh",
+  "region": "台灣",
+  "category": "application",
+  "date": "2026-12-30",
+  "published": "2026-12-30T08:17+08:00",
+  "translated": false,
+  "model": "groq::openai/gpt-oss-120b"
+ },
  "https://www.courant.com/2026/12/28/amazon-says-misinformation-spreading-about-ultrafast-drone-delivery-in-ct-what-to-know": {
   "id": "84751993160e",
   "url": "https://www.courant.com/2026/12/28/amazon-says-misinformation-spreading-about-ultrafast-drone-delivery-in-ct-what-to-know",
@@ -5561,6 +6537,22 @@
   "published": "2026-12-23T00:01+08:00",
   "translated": true,
   "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://ocj.com/2026/12/featured-audio-how-drones-are-changing-crop-management": {
+  "id": "a8d25ab2cf5c",
+  "url": "https://ocj.com/2026/12/featured-audio-how-drones-are-changing-crop-management",
+  "title_orig": "Featured Audio: How Drones Are Changing Crop Management",
+  "title_zh": "俄亥俄州農民善用無人機提升作物管理效率",
+  "summary_zh": "俄亥俄州立大學教授John Fulton指出，農用無人機普及讓農民能更精準、及時噴灑殺菌劑、肥料與覆蓋作物種子，有望降低作業成本。他分享大學研發進展，並提醒農民匯入前需評估法規、機型選擇與操作訓練等關鍵因素。",
+  "source": "Ohio's Country Journal",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "application",
+  "date": "2026-12-29",
+  "published": "2026-12-29T20:01+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://www.unmannedairspace.info/counter-uas-systems-and-policies/patria-to-assemble-cv90-infantry-fighting-vehicles-with-anti-drone-capabilities-for-finland": {
   "id": "5ee26d94ac30",
@@ -6057,6 +7049,22 @@
   "published": "2026-12-29T13:52+08:00",
   "translated": false,
   "model": "groq::openai/gpt-oss-120b"
+ },
+ "https://www.msn.com/en-us/news/other/cuba-got-drones-training-from-iran-and-other-us-adversaries-trump-adviser-confirms/ar-AA2kzKLD": {
+  "id": "dbbf4ac3e46e",
+  "url": "https://www.msn.com/en-us/news/other/cuba-got-drones-training-from-iran-and-other-us-adversaries-trump-adviser-confirms/ar-AA2kzKLD",
+  "title_orig": "Cuba got drones, training from Iran and other US adversaries, Trump adviser confirms",
+  "title_zh": "白宮反恐主管證實古巴獲伊朗等國無人機與訓練 非民用玩具級產品",
+  "summary_zh": "白宮反恐主管塞巴·戈爾卡證實，古巴獲得的無人機及訓練來自伊朗等美國對手，強調這些不是民用玩具級無人機，具備軍事威脅性質，為美軍空襲哈瓦那港提供正當性依據。",
+  "source": "Just The News",
+  "feed": "Bing News",
+  "lang": "en",
+  "region": "國際",
+  "category": "global",
+  "date": "2026-12-30",
+  "published": "2026-12-30T00:57+08:00",
+  "translated": true,
+  "model": "nvidia::nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink": {
   "id": "8feb3889268d",
