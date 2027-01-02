@@ -174,7 +174,7 @@ footer a{{color:#fff}}
   <div class="wrap">
     <div class="topbar">
       <a class="brand" href="./"><img src="favicon.svg" alt=""><div><h1>{SITE}</h1><p>全球無人機產業・應用・教育・前瞻技術新聞，每日更新</p></div></a>
-      <nav class="cross" aria-label="相關網站"><a href="https://web31.subsidyking.tw/">智機補助王：AI・無人機・機器人補助與標案</a><a href="https://web31.subsidyking.tw/companies.html">無人機公司分析</a><a href="https://home.subsidyking.tw/">網站總覽</a></nav>
+      <nav class="cross" aria-label="相關網站"><a href="https://web31.subsidyking.tw/">智機補助王：AI・無人機・機器人補助與標案</a><a href="https://web31.subsidyking.tw/companies.html">無人機公司分析</a></nav>
     </div>
     <div class="stats"><span><b>{len(items)}</b>則新聞</span><span><b>{langs.get("zh", 0)}</b>則台灣與中文新聞</span><span><b>{langs.get("en", 0)}</b>則外語新聞（已譯為繁中）</span><span><b>{len(sources)}</b>個媒體來源</span><span>最後更新：{updated}（台北時間）</span></div>
   </div>
@@ -268,7 +268,7 @@ lines += ["", "## 資料", "", f"- [新聞資料 news.json]({BASE}news.json)：�
 for v in items[:20]:
     lines.append(f"- {v['date']}｜{v['category_name']}｜{v['title_zh']}（{v['source']}）")
 lines += ["", "## 相關網站", "", "- [智機補助王｜AI・無人機・機器人政府補助與標案網](https://web31.subsidyking.tw/)",
-          "- [無人機公司分析（2020–2026）](https://web31.subsidyking.tw/companies.html)", "- [網站總覽](https://home.subsidyking.tw/)", ""]
+          "- [無人機公司分析（2020–2026）](https://web31.subsidyking.tw/companies.html)", ""]
 open("llms.txt", "w", encoding="utf-8").write("\n".join(lines))
 
 open("favicon.svg", "w", encoding="utf-8").write('''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0b2545"/><g stroke="#ffffff" stroke-width="3" stroke-linecap="round"><path d="M20 22 44 42M44 22 20 42"/><circle cx="16" cy="18" r="7" fill="#f0a500" stroke="#f0a500"/><circle cx="48" cy="18" r="7" fill="#f0a500" stroke="#f0a500"/><circle cx="16" cy="46" r="7" fill="#f0a500" stroke="#f0a500"/><circle cx="48" cy="46" r="7" fill="#f0a500" stroke="#f0a500"/></g><rect x="26" y="26" width="12" height="12" rx="3" fill="#ffffff"/></svg>''')

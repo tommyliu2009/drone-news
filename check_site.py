@@ -18,6 +18,10 @@ for p in PUBLIC:
                 errs.append(f"{p}: 含違規字樣「{b}」x{n}")
         elif b.lower() in low:
             errs.append(f"{p}: 含違規字樣「{b}」x{low.count(b.lower())}")
+for p in PUBLIC:
+    t = open(p, encoding="utf-8", errors="ignore").read()
+    if re.search(r"home\.subsidyking\.tw|回到網站總覽|集團網站總覽", t, re.I):
+        errs.append(f"{p}: 不得連結到私人網站總覽")
 idx = open("index.html", encoding="utf-8").read()
 if "G-7374EDFKBH" not in idx:
     errs.append("index.html 缺少 GA4 G-7374EDFKBH")
